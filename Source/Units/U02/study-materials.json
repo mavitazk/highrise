@@ -1,0 +1,1576 @@
+{
+ "M_B_Charcoal": {
+  "color": [
+   0.1,
+   0.102,
+   0.118
+  ],
+  "rough": 0.95,
+  "weave": 1,
+  "strength": 0.55,
+  "spec": 0.2
+ },
+ "M_B_FieldShell": {
+  "color": [
+   0.52,
+   0.49,
+   0.44
+  ],
+  "rough": 0.95,
+  "weave": 1,
+  "strength": 0.7,
+  "spec": 0.2,
+  "tex": "T_FineWeave",
+  "size": [
+   30,
+   30
+  ],
+  "space": "world"
+ },
+ "M_B_FieldCushion": {
+  "color": [
+   0.58,
+   0.55,
+   0.5
+  ],
+  "rough": 0.95,
+  "weave": 1,
+  "strength": 0.32,
+  "spec": 0.2
+ },
+ "M_B_Boucle": {
+  "color": [
+   0.5,
+   0.455,
+   0.385
+  ],
+  "rough": 1.0,
+  "tex": "T_Boucle",
+  "size": [
+   30,
+   30
+  ],
+  "gain": 2.0,
+  "strength": 0.5,
+  "spec": 0.15,
+  "space": "world"
+ },
+ "M_B_SeatTaupe": {
+  "color": [
+   0.27,
+   0.22,
+   0.185
+  ],
+  "rough": 0.95,
+  "weave": 1,
+  "strength": 0.3,
+  "spec": 0.2
+ },
+ "M_B_Velvet": {
+  "color": [
+   0.56,
+   0.165,
+   0.028
+  ],
+  "rough": 0.85,
+  "weave": 1,
+  "strength": 0.12,
+  "spec": 0.25
+ },
+ "M_B_Ivory": {
+  "color": [
+   0.74,
+   0.7,
+   0.63
+  ],
+  "rough": 0.95,
+  "weave": 1,
+  "strength": 0.4,
+  "spec": 0.2
+ },
+ "M_B_Throw": {
+  "color": [
+   0.17,
+   0.125,
+   0.105
+  ],
+  "rough": 0.95,
+  "weave": 1,
+  "strength": 0.5,
+  "spec": 0.2
+ },
+ "M_B_Felt": {
+  "color": [
+   0.032,
+   0.034,
+   0.043
+  ],
+  "rough": 0.95,
+  "weave": 1,
+  "strength": 0.35,
+  "spec": 0.2
+ },
+ "M_B_FeltGrey": {
+  "color": [
+   0.085,
+   0.085,
+   0.09
+  ],
+  "rough": 0.95,
+  "weave": 1,
+  "strength": 0.35,
+  "space": "world",
+  "spec": 0.2
+ },
+ "M_B_Fringe": {
+  "color": [
+   0.62,
+   0.6,
+   0.56
+  ],
+  "rough": 0.95,
+  "spec": 0.2
+ },
+ "M_B_Rug": {
+  "color": [
+   1.2,
+   1.2,
+   1.2
+  ],
+  "rough": 1.0,
+  "tex": "T_Rug",
+  "size": [
+   79,
+   40
+  ],
+  "swap": true,
+  "spec": 0.1
+ },
+ "M_B_Steel": {
+  "color": [
+   0.016,
+   0.016,
+   0.017
+  ],
+  "rough": 0.45
+ },
+ "M_B_Frame": {
+  "color": [
+   0.013,
+   0.013,
+   0.016
+  ],
+  "rough": 0.38
+ },
+ "M_B_Ash": {
+  "color": [
+   0.022,
+   0.022,
+   0.025
+  ],
+  "rough": 0.55
+ },
+ "M_B_Bezel": {
+  "color": [
+   0.01,
+   0.01,
+   0.011
+  ],
+  "rough": 0.4
+ },
+ "M_B_Screen": {
+  "color": [
+   0.004,
+   0.004,
+   0.005
+  ],
+  "rough": 0.06
+ },
+ "M_B_Gloss": {
+  "color": [
+   0.04,
+   0.034,
+   0.03
+  ],
+  "rough": 0.13
+ },
+ "M_B_Nickel": {
+  "color": [
+   0.52,
+   0.49,
+   0.45
+  ],
+  "rough": 0.36,
+  "metal": 1.0
+ },
+ "M_B_Copper": {
+  "color": [
+   0.45,
+   0.19,
+   0.075
+  ],
+  "rough": 0.4
+ },
+ "M_B_Marble": {
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "rough": 0.16,
+  "tex": "T_Carrara",
+  "size": [
+   75,
+   56
+  ]
+ },
+ "M_B_DarkStone": {
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "rough": 0.06,
+  "tex": "T_DarkStone",
+  "size": [
+   60,
+   60
+  ]
+ },
+ "M_B_Porcelain": {
+  "color": [
+   0.72,
+   0.68,
+   0.6
+  ],
+  "rough": 0.55
+ },
+ "M_B_Pages": {
+  "color": [
+   0.7,
+   0.67,
+   0.6
+  ],
+  "rough": 0.8
+ },
+ "M_B_CoverWhite": {
+  "color": [
+   0.62,
+   0.6,
+   0.54
+  ],
+  "rough": 0.4
+ },
+ "M_B_CoverInk": {
+  "color": [
+   0.045,
+   0.045,
+   0.05
+  ],
+  "rough": 0.45
+ },
+ "M_B_CoverOchre": {
+  "color": [
+   0.36,
+   0.2,
+   0.1
+  ],
+  "rough": 0.35
+ },
+ "M_B_Bone": {
+  "color": [
+   0.62,
+   0.5,
+   0.35
+  ],
+  "rough": 0.6
+ },
+ "M_B_Pampas": {
+  "color": [
+   0.75,
+   0.6,
+   0.4
+  ],
+  "rough": 1.0,
+  "spec": 0.1
+ },
+ "M_B_Twig": {
+  "color": [
+   0.07,
+   0.045,
+   0.03
+  ],
+  "rough": 0.9
+ },
+ "M_B_StoolSeat": {
+  "color": [
+   1.75,
+   1.35,
+   0.85
+  ],
+  "rough": 0.45,
+  "tex": "T_Veneer",
+  "size": [
+   60,
+   200
+  ],
+  "space": "world",
+  "strength": 1
+ },
+ "S_U02_Floor": {
+  "color": [
+   0.98,
+   1.0,
+   1.05
+  ],
+  "rough": 0.52,
+  "tex": "T_Floor",
+  "size": [
+   243.84,
+   142.24
+  ],
+  "space": "world",
+  "plain": false,
+  "spec": 0.4
+ },
+ "S_U02_Wall": {
+  "color": [
+   0.78,
+   0.755,
+   0.7
+  ],
+  "rough": 0.9,
+  "plain": false,
+  "spec": 0.3
+ },
+ "S_U02_Cabinet": {
+  "color": [
+   1.27,
+   1.34,
+   1.45
+  ],
+  "rough": 0.5,
+  "tex": "T_Veneer",
+  "size": [
+   81,
+   240
+  ],
+  "space": "world",
+  "plain": false,
+  "spec": 0.4
+ },
+ "S_U02_Quartz": {
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "rough": 0.16,
+  "tex": "T_Quartz",
+  "size": [
+   62,
+   46
+  ],
+  "space": "world",
+  "plain": false
+ },
+ "S_U02_Steel": {
+  "color": [
+   0.56,
+   0.55,
+   0.53
+  ],
+  "rough": 0.42,
+  "metal": 1.0,
+  "plain": false
+ },
+ "S_U02_Frame": {
+  "color": [
+   0.2,
+   0.193,
+   0.178
+  ],
+  "rough": 0.45,
+  "metal": 0.0,
+  "plain": false
+ },
+ "M_B_PillowGrey": {
+  "color": [
+   0.33,
+   0.32,
+   0.31
+  ],
+  "rough": 0.95,
+  "weave": 1,
+  "strength": 0.4,
+  "spec": 0.2
+ },
+ "M_B_Board": {
+  "color": [
+   0.5,
+   0.31,
+   0.16
+  ],
+  "rough": 0.55
+ },
+ "M_B_Paper": {
+  "color": [
+   0.8,
+   0.79,
+   0.76
+  ],
+  "rough": 0.95
+ },
+ "S_U02_Ledge": {
+  "color": [
+   0.3,
+   0.315,
+   0.34
+  ],
+  "rough": 0.36,
+  "plain": false,
+  "metal": 0.5,
+  "spec": 0.5
+ },
+ "S_U02_LedgeEdge": {
+  "color": [
+   0.02,
+   0.02,
+   0.022
+  ],
+  "rough": 0.5,
+  "plain": false
+ },
+ "S_U02_Bead": {
+  "color": [
+   0.62,
+   0.62,
+   0.6
+  ],
+  "rough": 0.35,
+  "plain": false
+ },
+ "S_U02_Cabinet2": {
+  "color": [
+   0.46,
+   0.5,
+   0.56
+  ],
+  "rough": 0.48,
+  "plain": false,
+  "tex": "T_Veneer",
+  "size": [
+   81,
+   240
+  ],
+  "space": "world",
+  "spec": 0.4
+ },
+ "S_U02_QuartzGrey": {
+  "color": [
+   0.46,
+   0.47,
+   0.49
+  ],
+  "rough": 0.2,
+  "plain": false,
+  "tex": "T_Quartz",
+  "size": [
+   62,
+   46
+  ],
+  "space": "world"
+ },
+ "S_U02_Gunmetal": {
+  "color": [
+   0.11,
+   0.105,
+   0.1
+  ],
+  "rough": 0.38,
+  "plain": false,
+  "metal": 0.8
+ },
+ "S_U02_Nickel": {
+  "color": [
+   0.55,
+   0.53,
+   0.5
+  ],
+  "rough": 0.3,
+  "plain": false,
+  "metal": 1.0
+ },
+ "S_U02_Porcelain": {
+  "color": [
+   0.8,
+   0.79,
+   0.76
+  ],
+  "rough": 0.14,
+  "plain": false
+ },
+ "S_U02_TileWall": {
+  "color": [
+   1.12,
+   1.14,
+   1.18
+  ],
+  "rough": 0.24,
+  "plain": false,
+  "tex": "T_TileWall",
+  "size": [
+   122,
+   122
+  ],
+  "space": "world"
+ },
+ "S_U02_TileFloor": {
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "rough": 0.42,
+  "plain": false,
+  "tex": "T_TileFloor",
+  "size": [
+   122,
+   122
+  ],
+  "space": "world"
+ },
+ "S_U02_White": {
+  "color": [
+   0.78,
+   0.77,
+   0.74
+  ],
+  "rough": 0.4,
+  "plain": false
+ },
+ "S_U02_Paper": {
+  "color": [
+   0.82,
+   0.81,
+   0.78
+  ],
+  "rough": 0.95,
+  "plain": false
+ },
+ "S_U02_BlackGlass": {
+  "color": [
+   0.01,
+   0.01,
+   0.011
+  ],
+  "rough": 0.08,
+  "plain": false
+ },
+ "S_U02_Door": {
+  "color": [
+   0.78,
+   0.765,
+   0.725
+  ],
+  "rough": 0.5,
+  "plain": false,
+  "spec": 0.4
+ },
+ "S_U02_EntryDoor": {
+  "color": [
+   0.75,
+   0.68,
+   0.62
+  ],
+  "rough": 0.5,
+  "plain": false,
+  "tex": "T_Veneer",
+  "size": [
+   81,
+   240
+  ],
+  "space": "uv",
+  "spec": 0.4
+ },
+ "S_U02_GlassEdge": {
+  "color": [
+   0.25,
+   0.36,
+   0.33
+  ],
+  "rough": 0.2,
+  "plain": false
+ },
+ "M_B_Birch": {
+  "color": [
+   1.25,
+   1.32,
+   1.45
+  ],
+  "rough": 0.5,
+  "tex": "T_Birch",
+  "size": [
+   200,
+   40
+  ],
+  "space": "world",
+  "spec": 0.4
+ },
+ "M_B_AshPale": {
+  "color": [
+   1.08,
+   0.98,
+   0.88
+  ],
+  "rough": 0.55,
+  "tex": "T_Birch",
+  "size": [
+   200,
+   40
+  ],
+  "space": "world",
+  "spec": 0.4
+ },
+ "M_B_Oak": {
+  "color": [
+   0.75,
+   0.68,
+   0.6
+  ],
+  "rough": 0.55,
+  "tex": "T_Birch",
+  "size": [
+   120,
+   30
+  ],
+  "space": "uv",
+  "spec": 0.4
+ },
+ "M_B_GreyOak": {
+  "color": [
+   0.075,
+   0.068,
+   0.062
+  ],
+  "rough": 0.6
+ },
+ "M_B_Sheet": {
+  "color": [
+   0.76,
+   0.745,
+   0.71
+  ],
+  "rough": 0.95,
+  "tex": "T_Weave",
+  "size": [
+   9,
+   8
+  ],
+  "gain": 2.0,
+  "strength": 0.12,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_Duvet": {
+  "color": [
+   0.34,
+   0.29,
+   0.25
+  ],
+  "rough": 0.95,
+  "tex": "T_Weave",
+  "size": [
+   10,
+   9
+  ],
+  "gain": 2.0,
+  "strength": 0.1,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_Tweed": {
+  "color": [
+   0.33,
+   0.305,
+   0.285
+  ],
+  "rough": 0.95,
+  "tex": "T_Tweed",
+  "size": [
+   25,
+   25
+  ],
+  "gain": 2.0,
+  "strength": 0.16,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_HeatherGrey": {
+  "color": [
+   0.5,
+   0.495,
+   0.485
+  ],
+  "rough": 0.95,
+  "tex": "T_FineWeave",
+  "size": [
+   30,
+   30
+  ],
+  "gain": 2.0,
+  "strength": 0.2,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_KnotGrey": {
+  "color": [
+   0.46,
+   0.45,
+   0.43
+  ],
+  "rough": 0.95,
+  "tex": "T_Boucle",
+  "size": [
+   30,
+   30
+  ],
+  "gain": 2.0,
+  "strength": 0.15,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_Curtain": {
+  "color": [
+   0.8,
+   0.79,
+   0.77
+  ],
+  "rough": 0.95,
+  "tex": "T_Weave",
+  "size": [
+   9,
+   8
+  ],
+  "gain": 2.0,
+  "strength": 0.06,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_CurtainLining": {
+  "color": [
+   0.05,
+   0.05,
+   0.055
+  ],
+  "rough": 0.95,
+  "spec": 0.2
+ },
+ "M_B_CreamRug": {
+  "color": [
+   1.05,
+   1.05,
+   1.05
+  ],
+  "rough": 1.0,
+  "tex": "T_CreamRug",
+  "size": [
+   60,
+   60
+  ],
+  "space": "world",
+  "spec": 0.1
+ },
+ "M_B_ShelfWhite": {
+  "color": [
+   0.74,
+   0.73,
+   0.7
+  ],
+  "rough": 0.45
+ },
+ "M_B_DeskWhite": {
+  "color": [
+   0.78,
+   0.775,
+   0.75
+  ],
+  "rough": 0.4
+ },
+ "M_B_GlossWhite": {
+  "color": [
+   0.78,
+   0.77,
+   0.74
+  ],
+  "rough": 0.12
+ },
+ "M_B_BlackSteel": {
+  "color": [
+   0.02,
+   0.02,
+   0.021
+  ],
+  "rough": 0.5
+ },
+ "M_B_ChairGrey": {
+  "color": [
+   0.62,
+   0.62,
+   0.6
+  ],
+  "rough": 0.5
+ },
+ "M_B_Mesh": {
+  "color": [
+   0.5,
+   0.505,
+   0.5
+  ],
+  "rough": 0.9,
+  "tex": "T_Weave",
+  "size": [
+   4,
+   3.5
+  ],
+  "gain": 2.0,
+  "strength": 0.12,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_Mat": {
+  "color": [
+   0.05,
+   0.05,
+   0.054
+  ],
+  "rough": 0.9
+ },
+ "M_B_Coffee": {
+  "color": [
+   0.32,
+   0.2,
+   0.12
+  ],
+  "rough": 0.5
+ },
+ "M_B_Putty": {
+  "color": [
+   0.5,
+   0.41,
+   0.31
+  ],
+  "rough": 0.5
+ },
+ "M_B_Cream": {
+  "color": [
+   0.62,
+   0.53,
+   0.4
+  ],
+  "rough": 0.7
+ },
+ "M_B_Clay": {
+  "color": [
+   0.52,
+   0.45,
+   0.37
+  ],
+  "rough": 0.85
+ },
+ "M_B_Navy": {
+  "color": [
+   0.02,
+   0.032,
+   0.075
+  ],
+  "rough": 0.7
+ },
+ "M_B_PillowDark": {
+  "color": [
+   0.05,
+   0.05,
+   0.055
+  ],
+  "rough": 0.95,
+  "tex": "T_Weave",
+  "size": [
+   14,
+   12.2
+  ],
+  "gain": 2.0,
+  "strength": 0.5,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_CoverRed": {
+  "color": [
+   0.35,
+   0.045,
+   0.03
+  ],
+  "rough": 0.6
+ },
+ "M_B_CoverBlue": {
+  "color": [
+   0.06,
+   0.12,
+   0.25
+  ],
+  "rough": 0.6
+ },
+ "M_B_CoverGreen": {
+  "color": [
+   0.09,
+   0.16,
+   0.1
+  ],
+  "rough": 0.6
+ },
+ "M_B_CoverSand": {
+  "color": [
+   0.5,
+   0.42,
+   0.32
+  ],
+  "rough": 0.6
+ },
+ "M_B_CoverGrey": {
+  "color": [
+   0.25,
+   0.25,
+   0.25
+  ],
+  "rough": 0.6
+ },
+ "M_B_CoverMustard": {
+  "color": [
+   0.5,
+   0.3,
+   0.05
+  ],
+  "rough": 0.6
+ },
+ "M_B_ArtPale": {
+  "color": [
+   0.62,
+   0.68,
+   0.55
+  ],
+  "rough": 0.6
+ },
+ "M_B_ArtGreen": {
+  "color": [
+   0.33,
+   0.45,
+   0.27
+  ],
+  "rough": 0.6
+ },
+ "M_B_ArtRed": {
+  "color": [
+   0.55,
+   0.1,
+   0.05
+  ],
+  "rough": 0.6
+ },
+ "M_B_Lavender": {
+  "color": [
+   0.07,
+   0.05,
+   0.1
+  ],
+  "rough": 0.6
+ },
+ "S_U02_SteelBrushed": {
+  "color": [
+   0.66,
+   0.66,
+   0.65
+  ],
+  "rough": 0.5,
+  "metal": 0.75,
+  "plain": false
+ },
+ "S_U02_SteelDark": {
+  "color": [
+   0.2,
+   0.2,
+   0.2
+  ],
+  "rough": 0.42,
+  "metal": 0.8,
+  "plain": false
+ },
+ "S_U02_CastIron": {
+  "color": [
+   0.022,
+   0.022,
+   0.023
+  ],
+  "rough": 0.62,
+  "plain": false
+ },
+ "S_U02_Brass": {
+  "color": [
+   0.62,
+   0.42,
+   0.16
+  ],
+  "rough": 0.3,
+  "metal": 1.0,
+  "plain": false
+ },
+ "S_U02_BlackPlastic": {
+  "color": [
+   0.014,
+   0.014,
+   0.015
+  ],
+  "rough": 0.42,
+  "plain": false
+ },
+ "S_U02_Chrome": {
+  "color": [
+   0.66,
+   0.65,
+   0.63
+  ],
+  "rough": 0.14,
+  "metal": 1.0,
+  "plain": false
+ },
+ "M_B_ToasterBlack": {
+  "color": [
+   0.014,
+   0.014,
+   0.016
+  ],
+  "rough": 0.55
+ },
+ "M_B_WarmWood": {
+  "color": [
+   1.35,
+   1.2,
+   1.0
+  ],
+  "rough": 0.42,
+  "tex": "T_Birch",
+  "size": [
+   90,
+   24
+  ],
+  "space": "world",
+  "spec": 0.45
+ },
+ "M_B_Maple": {
+  "color": [
+   1.12,
+   1.08,
+   1.0
+  ],
+  "rough": 0.5,
+  "tex": "T_Birch",
+  "size": [
+   120,
+   24
+  ],
+  "space": "world",
+  "spec": 0.4
+ },
+ "M_B_Orange": {
+  "color": [
+   0.62,
+   0.2,
+   0.015
+  ],
+  "rough": 0.45
+ },
+ "M_B_Nickel2": {
+  "color": [
+   0.5,
+   0.475,
+   0.44
+  ],
+  "rough": 0.33,
+  "metal": 0.8
+ },
+ "M_B_LampGrey": {
+  "color": [
+   0.52,
+   0.5,
+   0.46
+  ],
+  "rough": 0.45
+ },
+ "S_U02_Steel3": {
+  "color": [
+   0.78,
+   0.77,
+   0.75
+  ],
+  "rough": 0.45,
+  "metal": 0.8,
+  "plain": false
+ },
+ "S_U02_HoodMesh": {
+  "color": [
+   0.36,
+   0.36,
+   0.35
+  ],
+  "rough": 0.42,
+  "metal": 0.8,
+  "plain": false
+ },
+ "S_U02_MicroMesh": {
+  "color": [
+   0.018,
+   0.017,
+   0.016
+  ],
+  "rough": 0.28,
+  "plain": false
+ },
+ "S_U02_PrintGrey": {
+  "color": [
+   0.16,
+   0.16,
+   0.155
+  ],
+  "rough": 0.5,
+  "plain": false
+ },
+ "M_B_AcreTweed": {
+  "color": [
+   0.36,
+   0.295,
+   0.25
+  ],
+  "rough": 0.95,
+  "tex": "T_Tweed",
+  "size": [
+   25,
+   25
+  ],
+  "gain": 2.0,
+  "strength": 0.16,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_ThrowBand": {
+  "color": [
+   0.42,
+   0.4,
+   0.37
+  ],
+  "rough": 0.95,
+  "weave": 1,
+  "strength": 0.5,
+  "spec": 0.2
+ },
+ "M_B_ThrowFringe": {
+  "color": [
+   0.66,
+   0.61,
+   0.52
+  ],
+  "rough": 0.95,
+  "spec": 0.2
+ },
+ "M_B_Nickel3": {
+  "color": [
+   0.6,
+   0.575,
+   0.54
+  ],
+  "rough": 0.52,
+  "metal": 0.7
+ },
+ "M_B_NickelIn": {
+  "color": [
+   0.72,
+   0.68,
+   0.6
+  ],
+  "rough": 0.5
+ },
+ "M_B_LampCream": {
+  "color": [
+   0.74,
+   0.71,
+   0.64
+  ],
+  "rough": 0.5
+ },
+ "M_B_Mosaic1": {
+  "color": [
+   0.37,
+   0.338,
+   0.295
+  ],
+  "rough": 0.5
+ },
+ "M_B_Mosaic2": {
+  "color": [
+   0.35,
+   0.32,
+   0.28
+  ],
+  "rough": 0.5
+ },
+ "M_B_Mosaic3": {
+  "color": [
+   0.39,
+   0.355,
+   0.31
+  ],
+  "rough": 0.5
+ },
+ "M_B_Grout": {
+  "color": [
+   0.36,
+   0.34,
+   0.31
+  ],
+  "rough": 0.9
+ },
+ "M_B_WhiteMarble": {
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "rough": 0.16,
+  "tex": "T_Carrara",
+  "size": [
+   40,
+   30
+  ],
+  "space": "world"
+ },
+ "M_B_Linen": {
+  "color": [
+   0.72,
+   0.68,
+   0.6
+  ],
+  "rough": 0.95,
+  "tex": "T_Linen",
+  "size": [
+   30,
+   30
+  ],
+  "gain": 2.0,
+  "strength": 0.35,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_BenchTweed": {
+  "color": [
+   0.3,
+   0.285,
+   0.265
+  ],
+  "rough": 0.95,
+  "tex": "T_Tweed",
+  "size": [
+   20,
+   20
+  ],
+  "gain": 2.0,
+  "strength": 0.75,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_Blossom": {
+  "color": [
+   0.82,
+   0.8,
+   0.72
+  ],
+  "rough": 0.7
+ },
+ "M_B_Bud": {
+  "color": [
+   0.42,
+   0.42,
+   0.2
+  ],
+  "rough": 0.7
+ },
+ "M_B_VaseMatte": {
+  "color": [
+   0.74,
+   0.72,
+   0.68
+  ],
+  "rough": 0.7
+ },
+ "M_B_Glaze": {
+  "color": [
+   0.62,
+   0.56,
+   0.46
+  ],
+  "rough": 0.2
+ },
+ "M_B_Throw2": {
+  "color": [
+   0.17,
+   0.158,
+   0.148
+  ],
+  "rough": 0.95,
+  "weave": 1,
+  "strength": 0.5,
+  "spec": 0.2
+ },
+ "M_B_CoverPink": {
+  "color": [
+   0.55,
+   0.27,
+   0.24
+  ],
+  "rough": 0.6
+ },
+ "M_B_CoverTeal": {
+  "color": [
+   0.13,
+   0.33,
+   0.34
+  ],
+  "rough": 0.6
+ },
+ "M_B_CoverCream": {
+  "color": [
+   0.6,
+   0.52,
+   0.36
+  ],
+  "rough": 0.6
+ },
+ "M_B_CoverSky": {
+  "color": [
+   0.12,
+   0.31,
+   0.5
+  ],
+  "rough": 0.6
+ },
+ "M_B_PlyDark": {
+  "color": [
+   0.37,
+   0.235,
+   0.13
+  ],
+  "rough": 0.7
+ },
+ "M_B_PlyLight": {
+  "color": [
+   0.5,
+   0.35,
+   0.21
+  ],
+  "rough": 0.65
+ },
+ "M_B_AshPost": {
+  "color": [
+   1.1,
+   0.95,
+   0.78
+  ],
+  "rough": 0.55,
+  "tex": "T_Birch",
+  "size": [
+   120,
+   30
+  ],
+  "space": "uv",
+  "spec": 0.4
+ },
+ "M_B_PlyDark2": {
+  "color": [
+   0.47,
+   0.33,
+   0.2
+  ],
+  "rough": 0.7
+ },
+ "M_B_PlyLight2": {
+  "color": [
+   0.66,
+   0.5,
+   0.33
+  ],
+  "rough": 0.62
+ },
+ "M_B_BirchPly": {
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "rough": 0.5,
+  "tex": "T_BirchPly",
+  "size": [
+   110,
+   55
+  ],
+  "space": "uv",
+  "spec": 0.4
+ },
+ "M_B_OakTop": {
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "rough": 0.5,
+  "tex": "T_OakTop",
+  "size": [
+   60,
+   30
+  ],
+  "space": "uv",
+  "spec": 0.4
+ },
+ "S_U02_Trim": {
+  "color": [
+   0.8,
+   0.795,
+   0.775
+  ],
+  "rough": 0.45,
+  "plain": false,
+  "spec": 0.4
+ },
+ "S_U02_Putty": {
+  "color": [
+   0.615,
+   0.585,
+   0.53
+  ],
+  "rough": 0.9,
+  "plain": false,
+  "spec": 0.3
+ },
+ "S_U02_EntryFrame": {
+  "color": [
+   0.075,
+   0.066,
+   0.06
+  ],
+  "rough": 0.5,
+  "plain": false,
+  "spec": 0.4
+ },
+ "S_U02_Ceramic": {
+  "color": [
+   0.74,
+   0.73,
+   0.7
+  ],
+  "rough": 0.3,
+  "plain": false,
+  "spec": 0.4
+ },
+ "M_B_FeltMelange": {
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "rough": 1.0,
+  "tex": "T_FeltMelange",
+  "size": [
+   22,
+   22
+  ],
+  "space": "world",
+  "spec": 0.1
+ },
+ "M_B_FeltEdge": {
+  "color": [
+   0.3,
+   0.3,
+   0.295
+  ],
+  "rough": 1.0,
+  "spec": 0.1
+ },
+ "M_B_PillowInk": {
+  "color": [
+   0.018,
+   0.018,
+   0.021
+  ],
+  "rough": 0.95,
+  "tex": "T_Weave",
+  "size": [
+   14,
+   12.2
+  ],
+  "gain": 2.0,
+  "strength": 0.5,
+  "spec": 0.2,
+  "space": "world"
+ },
+ "M_B_PampasStem": {
+  "color": [
+   0.42,
+   0.27,
+   0.11
+  ],
+  "rough": 0.9,
+  "spec": 0.15
+ },
+ "M_B_Pampas2": {
+  "color": [
+   0.52,
+   0.395,
+   0.285
+  ],
+  "rough": 1.0,
+  "spec": 0.05
+ },
+ "M_B_Pampas3": {
+  "color": [
+   0.4,
+   0.295,
+   0.205
+  ],
+  "rough": 1.0,
+  "spec": 0.05
+ },
+ "M_B_SwovalTop": {"color": [1, 1, 1], "rough": 0.16, "tex": "T_SwovalTop", "size": [157.48, 81.28]},
+ "M_B_BoucleLoops": {"color": [0.5, 0.455, 0.385], "rough": 1.0, "tex": "T_BoucleLoops", "size": [24, 24], "gain": 2.06, "strength": 1.0, "spec": 0.15, "bump": "T_BoucleLoops_N"},
+ "M_B_WoolGrey": {"color": [0.5, 0.5, 0.49], "rough": 0.95, "tex": "T_WoolGrey", "size": [24, 24], "gain": 1.62, "bump": "T_WoolGrey_N", "strength": 1.0, "spec": 0.2},
+ "M_B_OakWarm": {"color": [1, 1, 1], "rough": 0.5, "tex": "T_OakWarm", "size": [60, 15], "gain": 1.0, "bump": "T_OakWarm_N", "spec": 0.35},
+ "M_B_DuvetWeave": {"color": [0.33, 0.285, 0.25], "rough": 0.95, "tex": "T_DuvetWeave", "size": [16, 16], "gain": 1.95, "bump": "T_DuvetWeave_N", "strength": 1.0, "spec": 0.2},
+ "M_B_SheetCotton": {"color": [0.76, 0.75, 0.725], "rough": 0.9, "tex": "T_SheetCotton", "size": [90, 90], "gain": 1.48, "bump": "T_SheetCotton_N", "strength": 1.0, "spec": 0.25},
+ "M_B_LibbyWeave": {"color": [0.1, 0.102, 0.118], "rough": 0.95, "tex": "T_LibbyWeave", "size": [20, 20], "gain": 6.36, "strength": 1.0, "spec": 0.2, "bump": "T_LibbyWeave_N"},
+ "M_B_AcreWeave": {"color": [0.45, 0.405, 0.35], "rough": 0.95, "tex": "T_AcreWeave", "size": [20, 20], "gain": 2.34, "strength": 1.0, "spec": 0.2, "bump": "T_AcreWeave_N"},
+ "M_B_BlackAsh": {"color": [0.036, 0.036, 0.039], "rough": 0.55, "tex": "T_BlackAsh", "size": [90, 22.5], "gain": 2.0, "strength": 1.0, "spec": 0.4, "bump": "T_BlackAsh_N"},
+ "M_B_GreyOak2": {"color": [0.15, 0.14, 0.132], "rough": 0.55, "tex": "T_GreyOak", "size": [90, 22.5], "gain": 2.04, "strength": 1.0, "spec": 0.4, "bump": "T_GreyOak_N"},
+ "M_B_PadWeave": {"color": [0.178, 0.181, 0.183], "rough": 0.95, "tex": "T_PadWeave", "size": [20, 20], "gain": 6.0, "strength": 1.0, "spec": 0.2, "bump": "T_PadWeave_N"},
+ "M_B_DarkStone2": {"color": [1, 1, 1], "rough": 0.03, "tex": "T_DarkStone2", "size": [92, 92], "gain": 1.0},
+ "M_B_GlassEdge": {"color": [0.02, 0.06, 0.055], "rough": 0.05},
+ "M_B_PaperGrey": {"color": [0.42, 0.42, 0.4], "rough": 0.5},
+ "M_B_ErwinAsh": {"color": [0.02, 0.02, 0.022], "rough": 0.42, "tex": "T_BlackAsh", "size": [90, 22.5], "gain": 2.0, "strength": 1.0, "spec": 0.4, "bump": "T_BlackAsh_N"},
+ "M_B_ErwinWool": {"color": [0.3, 0.288, 0.275], "rough": 0.95, "tex": "T_ErwinWool", "size": [20, 20], "gain": 1.62, "strength": 1, "spec": 0.2, "bump": "T_ErwinWool_N"},
+ "M_B_Throw2D": {"color": [0.17, 0.158, 0.148], "rough": 0.95, "tex": "T_ErwinWool", "size": [24, 24], "gain": 1.62, "strength": 1.0, "spec": 0.2, "bump": "T_ErwinWool_N"},
+ "M_B_ThrowBandD": {"color": [0.42, 0.4, 0.37], "rough": 0.95, "tex": "T_ErwinWool", "size": [24, 24], "gain": 1.62, "strength": 1.0, "spec": 0.2, "bump": "T_ErwinWool_N"},
+ "M_B_IvoryD": {"color": [0.74, 0.7, 0.63], "rough": 0.95, "tex": "T_DuvetWeave", "size": [22, 22], "gain": 1.95, "strength": 1.0, "spec": 0.2, "bump": "T_DuvetWeave_N"},
+ "M_B_PillowGreyD": {"color": [0.33, 0.32, 0.31], "rough": 0.95, "tex": "T_ErwinWool", "size": [18, 18], "gain": 1.62, "strength": 1.0, "spec": 0.2, "bump": "T_ErwinWool_N", "bstr": 0.4},
+ "M_B_VelvetD": {"color": [0.56, 0.165, 0.028], "rough": 0.85, "tex": "T_ErwinWool", "size": [12, 12], "gain": 1.62, "strength": 1.0, "spec": 0.25, "bump": "T_ErwinWool_N", "bstr": 0.45},
+ "M_B_FeltD": {"color": [0.032, 0.034, 0.043], "rough": 0.95, "tex": "T_WoolGrey", "size": [24, 24], "gain": 1.62, "strength": 1.0, "spec": 0.2, "bump": "T_WoolGrey_N"},
+ "M_B_PillowDarkD": {"color": [0.05, 0.05, 0.055], "rough": 0.95, "tex": "T_DuvetWeave", "size": [20, 20], "gain": 1.95, "strength": 1.0, "spec": 0.2, "bump": "T_DuvetWeave_N", "space": "world"},
+ "M_B_PillowInkD": {"color": [0.018, 0.018, 0.021], "rough": 0.95, "tex": "T_DuvetWeave", "size": [20, 20], "gain": 1.95, "strength": 1.0, "spec": 0.2, "bump": "T_DuvetWeave_N", "space": "world"},
+ "M_B_KnotGreyD": {"color": [0.46, 0.45, 0.43], "rough": 0.95, "tex": "T_ErwinWool", "size": [20, 20], "gain": 1.62, "strength": 1.0, "spec": 0.2, "bump": "T_ErwinWool_N", "space": "world"},
+ "M_B_LinenD": {"color": [0.72, 0.68, 0.6], "rough": 0.95, "tex": "T_DuvetWeave", "size": [20, 20], "gain": 1.95, "strength": 1.0, "spec": 0.2, "bump": "T_DuvetWeave_N", "space": "world"},
+ "M_B_MeshD": {"color": [0.5, 0.505, 0.5], "rough": 0.9, "tex": "T_DuvetWeave", "size": [12, 12], "gain": 1.95, "strength": 0.3, "spec": 0.2, "bump": "T_DuvetWeave_N", "space": "world", "bstr": 0.5},
+ "M_B_BoucleD": {"color": [0.5, 0.455, 0.385], "rough": 0.95, "tex": "T_LibbyWeave", "size": [28, 28], "gain": 6.36, "strength": 0.45, "spec": 0.15, "bump": "T_LibbyWeave_N", "space": "world"},
+ "M_B_FeltMelangeD": {"color": [1, 1, 1], "rough": 1.0, "tex": "T_FeltMelange", "size": [22, 22], "space": "world", "spec": 0.1, "bump": "T_WoolGrey_N"}
+}

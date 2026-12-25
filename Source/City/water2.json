@@ -1,0 +1,17 @@
+{
+ "City_Terrain": {
+  "mats": {
+   "City_Sound": "/Game/U02Study/Ext/M_Ext_Water2"
+  }
+ },
+ "City_Sea": {
+  "mats": {
+   "City_Water": "/Game/U02Study/Ext/M_Ext_Water2"
+  }
+ },
+ "City_FarLand": {
+  "mats": {
+   "Far_Land": "/Game/U02Study/Ext/M_Ext_Far2"
+  }
+ }
+}

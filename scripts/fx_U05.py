@@ -1,0 +1,11 @@
+# Unit U05 fixtures v2 (world metres)
+begin("U05")
+FK=Frame("+X",7.97,0); counter(FK,34.551,38.146,sink=36.977,rng=35.427); fridge(FK,33.741,0.77)
+island(5.132,35.228,6.046,37.048)
+FM=Frame("+Y",0,32.286); vanity(FM,1.379,3.351,[1.809,2.922]); toilet(FM,3.82)
+shower(Frame("-Y",0,30.46),4.877,5.963,1.469,5.394,["u0"]); towelbar(Frame("-Y",0,30.46),1.75)
+freestanding_tub(COL,"%s_%d"%(PFX,_n()),0.823,31.364,90)   # 63x32 reference tub (11-17), was a 0.84 x 1.61 box
+F2=Frame("-Y",0,29.655); vanity(F2,8.375,10.546,[9.727]); toilet(F2,11.158)
+shower(Frame("-X",10.093,0),31.372,32.271,1.463,31.833,["u0"])
+wd(Frame("-Y",0,26.918),7.032,side=True)
+hvac(8.733,26.96,9.329,27.811)

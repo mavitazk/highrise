@@ -1,0 +1,14 @@
+*.blend1
+__pycache__/
+build/
+*.zip
+# private or generated: photos, product images, photo-based textures, Unreal assets
+*.HEIC
+*.uasset
+*.umap
+*.fbx
+Photographs/
+ProductImages/
+textures/
+reviews/
+unit02/tools/out/

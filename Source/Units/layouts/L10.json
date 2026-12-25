@@ -1,0 +1,49 @@
+{
+ "about": [
+  "Plan file of our unit L10 (4511-4611 and 4710-5210), only to test the wall builder: build.py makes it, compare.py lays the result against the approved L10. It does not replace L10.",
+  "Sizes in cm, read from the approved L10 on 2026-12-24 (measure.py). x = from the corridor (west) to the glass (east). y = from the north wall of the bedroom to the south. Boxes are [x0, x1, y0, y1].",
+  "The windows are not in this file. They come from ../homes/windows.json, so this tests that list too."
+ ],
+ "name": "L10",
+ "at": {"level": "lower", "x": 2909, "y": -1725.9},
+ "size": [926, 696.9],
+ "height": 305,
+ "glass": {"side": "university", "x": 926, "floor": 46, "floors": [46, 50, 52], "shift": -3},
+ "walls": {
+  "corridor": {"box": [-18, 0, -11, 709.9], "openings": ["entry"]},
+  "north": {"box": [0, 934.5, -11, 0]},
+  "south": {"box": [0, 934.5, 696.9, 709.9]},
+  "sink_wall": {"box": [0, 27, 431.9, 696.9]},
+  "hall": {"box": [278.6, 304.6, 0, 356.7], "openings": ["walk"]},
+  "bath_south": {"box": [0, 278.6, 266.6, 281.6], "openings": ["bath"]},
+  "shower_side": {"box": [144.8, 164.8, 156.3, 266.6]},
+  "laundry_north": {"box": [304.6, 422.8, 163.9, 180.9], "openings": ["wd"]},
+  "laundry_east": {"box": [400.8, 422.8, 180.9, 284.1]},
+  "laundry_south": {"box": [304.6, 400.8, 269.1, 284.1]},
+  "closed_north": {"box": [422.8, 496.5, 239, 249]},
+  "closed_west": {"box": [422.4, 432.4, 249, 342.7]},
+  "bedroom_west": {"box": [496.5, 511.5, 0, 342.7], "openings": ["barn"]},
+  "middle": {"box": [304.6, 934.5, 342.7, 356.7], "openings": ["coat", "bed"]}
+ },
+ "openings": {
+  "entry": {"wall": "corridor", "from": 289.1, "to": 380.5, "top": 243.8, "frame": "entry"},
+  "walk": {"wall": "hall", "from": 62.1, "to": 153.5, "top": 233.7},
+  "bath": {"wall": "bath_south", "from": 176, "to": 267.4, "top": 233.7},
+  "wd": {"wall": "laundry_north", "from": 314, "to": 390.2, "top": 233.7, "casing": [1, 1, 0, 0]},
+  "barn": {"wall": "bedroom_west", "from": 68.1, "to": 159.5, "top": 233.7, "frame": "none"},
+  "coat": {"wall": "middle", "from": 314.5, "to": 405.9, "top": 233.7, "casing": [0, 0, 1, 1]},
+  "bed": {"wall": "middle", "from": 524, "to": 615.4, "top": 233.7}
+ },
+ "column": [850.2, 934.5, 356.7, 419.3],
+ "ledge": 20.35,
+ "rooms": {
+  "Living and kitchen": {"boxes": [[304.6, 926, 419.3, 696.9], [304.6, 850.2, 356.7, 419.3], [27, 304.6, 431.9, 696.9], [0, 304.6, 356.7, 431.9]], "ceiling": 305},
+  "Entry hall": {"boxes": [[0, 278.6, 281.6, 356.7]], "ceiling": 305},
+  "Bedroom": {"boxes": [[511.5, 926, 0, 342.7]], "ceiling": 274, "soffit": 55},
+  "Bath": {"boxes": [[0, 278.6, 0, 156.3], [164.8, 278.6, 156.3, 266.6]], "ceiling": 257},
+  "Shower": {"boxes": [[0, 144.8, 156.3, 266.6]], "ceiling": 257},
+  "Walk-in closet": {"boxes": [[304.6, 496.5, 0, 163.9], [422.8, 496.5, 163.9, 239]], "ceiling": 257},
+  "Laundry": {"boxes": [[304.6, 400.8, 180.9, 269.1]], "ceiling": 257},
+  "Coat closet": {"boxes": [[304.6, 422.4, 284.1, 342.7]], "ceiling": 257}
+ }
+}

@@ -1,0 +1,4 @@
+{"unit":"L10","folder":"Source/Units/L10","button":["L10",23],"z":31,"floors":[41,52],"home":41,
+ "own":["L10_","Unit_L10_","F_L10_","L_L10_"],"shell":"Unit_L10_Shell","assets":"/Game/U02Study/L10/","old_shell":"/Game/Building/SM_Unit_L10_Shell_v5",
+ "stages":"Source/Units/L10/stages.py","views":"Source/Units/L10/views.json","lamp":"L_L10_BR1-04",
+ "shades":{"View_Shade_L10":{"x":3880,"y":[-2672,-1960],"z":[65,300],"like":"Unit_L10_Windows"}}}

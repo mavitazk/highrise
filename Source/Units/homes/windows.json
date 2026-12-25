@@ -1,0 +1,68 @@
+{
+ "about": [
+  "Every opening window and post on floors 41 to 57, read from the outside photos on 2026-12-24. check_windows.py checks this file and draws the sheet.",
+  "Each side has 20 strips of 183 cm, numbered 0 to 19 from left to right seen from OUTSIDE. Which strips have a solid panel is in homes.json under panels: pattern A leaves out strips 2, 5, 8, 11, 14, 17; B 0, 3, 6, ... 18; C 1, 4, 7, ... 16, 19. Strips 0 and 19 never have one.",
+  "A strip with a panel: glass, panel, glass. A strip without: one post in the middle (see posts).",
+  "open: L = left of the panel, R = right of the panel, l = left of the post, r = right of the post, all seen from outside. The number is the strip. An opening window is about 52 cm wide, with a post of 8 cm on its free side.",
+  "The opening windows follow the three patterns, but not strictly: where the home layout changes with the floor, some sit elsewhere. Those floors are under floors, and say the whole side again.",
+  "unsure: one floor on which a window could not be seen although the other floors of that pattern have it. It is in the list as on the other floors."
+ ],
+ "strip": 183,
+ "panel": [0.33, 0.65],
+ "slots": {"L": [0.02, 0.30], "R": [0.71, 0.99], "l": [-0.32, -0.02], "r": [0.02, 0.32]},
+ "slots_about": "In parts of a strip. L and R from the left edge of the strip, l and r from its post.",
+ "sides": {
+  "4th": {
+   "about": "4th Avenue. Strip 0 is at the corner with Union Street (U02), 19 at University Street.",
+   "photo": "4th-avenue-and-union-sides-5201-marked.jpg, all floors",
+   "unreal": {"axis": "x", "from": 0, "direction": 1, "wall": "y = 0"},
+   "posts": {"B": {"3": 0.69, "9": 0.35}},
+   "open": {
+    "A": "L1 r2 l5 L6 L9 L10 l14 l17 R18",
+    "B": "L1 R2 L5 l6 l9 L10 L14 L17 r18",
+    "C": "l1 R2 L5 L6 L9 l10 L14 L17 R18"},
+   "floors": {"42": "L1 R2 L5 R5 l9 L10 L14 L17 r18"}
+  },
+  "university": {
+   "about": "University Street. Strip 0 is at the corner with 4th Avenue, 19 at 5th Avenue.",
+   "photo": "aerial-tall.jpg, all floors; aerial-wide.jpg, 48 and up",
+   "unreal": {"axis": "y", "from": 0, "direction": -1, "wall": "x = 3845"},
+   "posts": {},
+   "open": {
+    "A": "L1 r2 l5 L6 L9 L10 L13 R13 l17 R18",
+    "B": "L1 R2 L5 R5 l9 L10 L13 L14 L17 r18",
+    "C": "l1 R2 L5 L6 L9 R9 l13 L14 L17 R18"},
+   "floors": {"53": "L1 r2 R4 L6 L9 L13 l14 l17 R18"},
+   "unsure": {"57": "R2"}
+  },
+  "5th": {
+   "about": "5th Avenue. Strip 0 is at the corner with University Street, 19 at Union Street.",
+   "photo": "aerial-tall.jpg, all floors; aerial-wide.jpg, 48 and up. R13 on 41 and r0 on 53 from the website's drawings of 4106 and 5306",
+   "unreal": {"axis": "x", "from": 3845, "direction": -1, "wall": "y = -3840"},
+   "posts": {},
+   "open": {
+    "A": "r0 R1 r2 L6 R6 R9 R10 R13 l17 R18",
+    "B": "r0 R1 R2 R5 r6 L10 R10 R13 L17 r18",
+    "C": "r0 r1 R2 R5 R6 R9 r10 L14 L17 R18"},
+   "floors": {
+    "50": "r0 r1 R2 R5 R6 R9 L11 L14 L17 R18",
+    "51": "r0 R1 R2 R5 r6 L10 R10 L14 L17 r18",
+    "53": "r0 R1 r2 L6 R6 R9 R10 l14 l17 R18",
+    "54": "r0 R1 R2 R5 r6 L10 R10 L14 L17 r18",
+    "55": "r0 R1 r2 L6 R6 R9 R10 l14 l17 R18",
+    "57": "r0 R1 R2 R5 r6 L10 R10 L14 L17 r18"},
+   "unsure": {"46": "r1", "52": "R5", "54": "r0"}
+  },
+  "union": {
+   "about": "Union Street. Strip 0 is at the corner with 5th Avenue, 19 at 4th Avenue (U02).",
+   "photo": "4th-avenue-and-union-sides-5201-marked.jpg, all floors, seen at a slant: the panels hide part of what is left of them",
+   "unreal": {"axis": "y", "from": -3840, "direction": 1, "wall": "x = 0"},
+   "posts": {},
+   "open": {
+    "A": "L1 r2 L6 R6 R9 R10 L13 R13 l17 R18",
+    "B": "L1 R2 R5 r6 L10 R10 L13 L14 L17 r18",
+    "C": "l1 R2 R5 R6 R9 r10 l13 L14 L17 R18"},
+   "floors": {}
+  }
+ }
+}

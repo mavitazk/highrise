@@ -1,0 +1,133 @@
+{
+ "about": [
+  "Plan file of 4704-5204, the first of the empty homes: see Docs/Plan/empty-homes.md. Traced 2026-12-24 from the website's drawing, not measured in the building.",
+  "All sizes in cm. x = from the inside of the glass (west) to the corridor (east). y = from the north wall of the home to the south. Boxes are [x0, x1, y0, y1].",
+  "Scale: 1 pixel of the drawing = 0.50 cm. Checked on the drawing of 4710 with our L10, and on the window strips of 183 cm.",
+  "Openings are drawn 88 cm wide. They are 91.4 here, around the same middle, as in every unit we built.",
+  "guess = not in the drawing."
+ ],
+ "name": "4704-5204",
+ "drawing": "(address left out)",
+ "drawing_px": {"cm_per_px": 0.5, "x0": 127, "y0": 90.5},
+ "at": {"level": "upper", "x": 0, "y": -2518, "why": "The missing panel strip (y 357 here) falls on the missing strip of L04 one level down, so windows and column line up. The spare space of our tower ends up between 04 and 05. To be confirmed in step 3."},
+ "size": [930, 701.5],
+ "glass": {"side": "union", "x": 0, "floor": 47, "floors": [47, 48, 49, 50, 51, 52], "shift": 126, "about": "Which side of the tower, for windows.json. shift = how far this home stands from the counted strips, because our tower is 185 cm wider than the real one."},
+ "walls": {
+  "north": {"box": [0, 944, -28, 0], "note": "party wall"},
+  "south": {"box": [0, 944, 701.5, 732.5], "note": "party wall with 4703, 31 cm if both homes stand on their windows; the drawing shows only its edge"},
+  "corridor": {"box": [930, 944, 0, 701.5], "openings": ["entry"]},
+  "bedroom_east": {"box": [399, 414, 0, 339.5], "openings": ["closet"]},
+  "bedroom_south": {"box": [6.5, 399, 324.5, 339.5], "openings": ["bedroom"]},
+  "bedroom_south_end": {"box": [6.5, 24, 339.5, 365], "note": "steps south to meet the window post"},
+  "bedroom_south_post": {"box": [0, 6.5, 353, 365]},
+  "closet_south": {"box": [414, 566.5, 238, 265]},
+  "shaft_west": {"box": [566.5, 580, 177, 300]},
+  "shaft_north": {"box": [580, 641.5, 177, 191]},
+  "shaft_south": {"box": [580, 641.5, 286.5, 300]},
+  "bath_west": {"box": [641.5, 655.5, 0, 300], "openings": ["walk"]},
+  "bath_south": {"box": [655.5, 930, 285, 300], "openings": ["bath"]},
+  "shower_side": {"box": [769.5, 782.5, 168, 285]},
+  "kitchen": {"box": [691, 713, 418, 701.5]},
+  "laundry_north": {"box": [713, 930, 452, 474], "openings": ["laundry"]}
+ },
+ "openings": {
+  "entry": {"wall": "corridor", "from": 352, "to": 443.4, "top": 243.8, "frame": "entry", "hinge": "to", "swings": "west"},
+  "closet": {"wall": "bedroom_east", "from": 73.6, "to": 165, "top": 233.7, "frame": "none", "slides": "south", "leaf": [391, 398, 174.5, 272.5]},
+  "bedroom": {"wall": "bedroom_south", "from": 297.5, "to": 388.9, "top": 233.7, "hinge": "to", "swings": "north"},
+  "walk": {"wall": "bath_west", "from": 76.8, "to": 168.2, "top": 233.7, "hinge": "to", "swings": "west"},
+  "bath": {"wall": "bath_south", "from": 664, "to": 755.4, "top": 233.7, "hinge": "from", "swings": "north"},
+  "laundry": {"wall": "laundry_north", "from": 721.3, "to": 812.7, "top": 233.7, "hinge": "from", "swings": "south"}
+ },
+ "column": [0, 74.5, 139, 209],
+ "ledge": 20,
+ "rooms": {
+  "Bedroom": {"boxes": [[20, 399, 0, 324.5]], "ceiling": 274},
+  "Living and kitchen": {"boxes": [[24, 691, 339.5, 701.5], [20, 24, 365, 701.5]], "ceiling": 305},
+  "Entry hall": {"boxes": [[713, 930, 300, 452], [691, 713, 300, 418]], "ceiling": 305, "guess": "ceiling height, as in L10"},
+  "Closet": {"boxes": [[414, 641.5, 0, 177], [414, 566.5, 177, 238]], "ceiling": 257},
+  "Bath": {"boxes": [[655.5, 930, 0, 168], [655.5, 769.5, 168, 285]], "ceiling": 257},
+  "Shower": {"boxes": [[782.5, 930, 172, 281]], "ceiling": 257},
+  "Laundry": {"boxes": [[713, 930, 474, 701.5]], "ceiling": 257},
+  "Niche": {"boxes": [[414, 566.5, 265, 294]], "ceiling": 257, "note": "the built-in shelves of 5603, made to fit (the owner, 2026-12-24)"}
+ },
+ "fixtures": {
+  "Island": {"box": [380, 522.5, 439.5, 520], "part": "island", "stone_end": "east", "seats": "north", "microwave": [451, 518, 467, 520]},
+  "Fridge": {"box": [385, 478, 627, 701.5], "part": "fridge in its cabinet, 92.8 wide"},
+  "Drawers": {"box": [478, 522.5, 638, 701.5], "part": "base and wall cabinet"},
+  "Range": {"box": [522.5, 599, 638, 701.5], "part": "range and hood"},
+  "Corner": {"box": [599, 691, 638, 701.5], "part": "base and wall cabinets"},
+  "Sink": {"box": [628.5, 691, 463, 638], "part": "sink wall", "sink_y": 568, "dishwasher_y": [468, 522]},
+  "Pantry": {"box": [628.5, 691, 424, 463], "part": "tall cabinet"},
+  "Vanity": {"box": [663.5, 840, 0, 53], "part": "vanity with two sinks", "sinks_x": [700, 803]},
+  "Toilet": {"box": [867.5, 906.5, 0, 73.5], "part": "toilet", "middle_x": 887.5},
+  "Shower": {"box": [782.5, 930, 172, 281], "part": "shower", "glass": "north", "head": "east"},
+  "Towel bar": {"box": [924, 930, 76, 142], "part": "towel bar"},
+  "Washer": {"box": [836, 916, 478, 548], "part": "washer"},
+  "Dryer": {"box": [836, 916, 552, 622], "part": "dryer"},
+  "Laundry end panel": {"box": [836, 930, 626, 628.5], "part": "panel"},
+  "Shaft": {"box": [586, 635, 196, 253.5], "part": "closed off", "note": "The drawing has a small access door on the closet side. In L10 the owner had that door removed, so it is a flush panel here."}
+ },
+ "rods": [
+  {"room": "Closet", "line": [414, 641.5, 27, 27]},
+  {"room": "Closet", "line": [414, 566.5, 209, 209]},
+  {"room": "Laundry", "line": [713, 930, 671, 671]},
+  {"room": "Laundry", "line": [902.5, 902.5, 474, 626]}
+ ],
+ "parts": {
+  "about": ["What build.py makes of the kit parts, one model per name: [part, x, y, yaw, arguments, options]. yaw = the wall it stands on: 0 north, 90 east, 180 south, -90 west. Also [strip, points, material] for baseboards and [box, sizes, material, rounding].",
+   "The kitchen is the mirror image of L10's. Outlets, switches, closet insides and laundry shelves are guesses in the style of L10 and U05."],
+  "BarnTrack": [["box", [390.6, 399, 68, 261, 236.5, 245], "Metal_Black", 0.15]],
+  "KitCab": [["fridgerun", 385, 701.5, 180, [306, 92.8, 137.5, 213.7], {"mir": true}], ["sinkrun", 691, 701.5, 90, [133.5, 238.5, 277.5], {"mir": true}]],
+  "Fridge": [["fridge", 431.4, 701.5, 180, [85], {"ox": 375.4, "oy": -596.4}]],
+  "Island": [["island_m", 522.5, 439.5, 0, [142.5, 80.5], {"mir": true}]],
+  "Niche": [["niche", 414.1, 265, 0, [152.3, 29.5]]],
+  "BathVanity": [["vanity", 655.6, 0, 0, [0, 184.4, [44.4, 147.4], 1], {"d": 53.5, "stone": "S_U02_Quartz"}]],
+  "Mirrors": [["mirror", 655.6, 0, 0, [2, 182.4, 98, 208, "frame"], {"y": 2.9}]],
+  "MirrorStrips": [["litband", 655.6, 0, 0, [2, 182.4, 98, 208, "frame"], {"y": 2.9}]],
+  "Shower": [["shower_", [772.7, 285], [0, -1], [1, 0], 157.3, 113, {"door": 75}]],
+  "BathFloors": [["box", [655.5, 930, 0, 172.1, 0, 0.55], "S_U02_TileFloor", 0], ["box", [655.5, 769.5, 167.9, 285, 0, 0.55], "S_U02_TileFloor", 0],
+   ["box", [664, 755.4, 285, 300, 0, 1.1], "S_U02_Quartz", 0.25], ["box", [641.5, 655.5, 76.8, 168.2, 0, 1.1], "S_U02_Quartz", 0.25],
+   ["strip", [[930, 171], [930, 0], [655.5, 0], [655.5, 69.3]], "S_U02_TileFloor"], ["strip", [[655.5, 175.7], [655.5, 285]], "S_U02_TileFloor"], ["strip", [[762.9, 285], [769.5, 285], [769.5, 168], [782.5, 168], [782.5, 171]], "S_U02_TileFloor"]],
+  "BathSmall": [["towelbar", 930, 76, 90, [4, 66, 118]], ["roundhook", 776, 168, 180, [0, 150]], ["wallplate", 850, 0, 0, [0, 106, "o"]], ["wallplate", 769.5, 240, 90, [0, 109, "ss"]]],
+  "Laundry": [["washer", 922, 478.5, 90, [69, 0, 97.6]], ["washer", 922, 552.5, 90, [69, 0, 97.6, true]]],
+  "Closet": [["closetwall", 641.5, 0, 0, [227.5], {"a": 99, "b": 160, "Z": [10, 41, 69, 97, 125, 154, 182], "mir": true}], ["hangbay", 566.5, 238, 180, [152.5]],
+   ["rodshelf", 930, 474, 90, [152.5]], ["box", [858, 930, 626.6, 628.5, 0, 182], "S_U02_Cabinet2", 0.08], ["rodshelf", 930, 701.5, 180, [217]]],
+  "Trim": [["strip", [[641.5, 69.3], [641.5, 0], [414, 0], [414, 73.6], [399, 73.6], [399, 0], [19.65, 0], [19.65, 139], [74.5, 139], [74.5, 209], [19.65, 209], [19.65, 324.5], [290, 324.5]]],
+   ["strip", [[396.4, 324.5], [399, 324.5], [399, 165], [414, 165], [414, 238], [566.5, 238], [566.5, 177], [641.5, 177], [641.5, 175.7]]],
+   ["strip", [[414, 294.6], [414, 339.5], [396.4, 339.5]]], ["strip", [[290, 339.5], [24, 339.5], [24, 365], [19.65, 365], [19.65, 701.5], [385, 701.5]]],
+   ["strip", [[691, 424], [691, 418], [713, 418], [713, 452]]], ["strip", [[820.2, 452], [930, 452]]], ["strip", [[930, 344.5], [930, 300], [762.9, 300]]], ["strip", [[656.5, 300], [566.5, 300], [566.5, 294.6]]],
+   ["strip", [[713.8, 474], [713, 474], [713, 701.5], [930, 701.5], [930, 474], [820.2, 474]]]],
+  "Fittings": [["wallplate", 19.65, 60, -90, [0, 44, "o"]], ["wallplate", 180, 0, 0, [0, 44, "o"]], ["wallplate", 345, 0, 0, [0, 44, "o"]], ["wallplate", 120, 324.5, 180, [0, 44, "o"]], ["wallplate", 278, 324.5, 180, [0, 109, "s"]], ["wallplate", 399, 300, 90, [0, 44, "o"]],
+   ["wallplate", 278, 339.5, 0, [0, 109, "s"]], ["wallplate", 120, 339.5, 0, [0, 44, "o"]], ["wallplate", 19.65, 440, -90, [0, 44, "o"]], ["wallplate", 19.65, 640, -90, [0, 44, "o"]], ["wallplate", 130, 701.5, 180, [0, 44, "o"]], ["wallplate", 340, 701.5, 180, [0, 44, "o"]],
+   ["thermostat", 612, 300, 0, [0, 113]], ["wallplate", 590, 300, 0, [0, 109, "s"]], ["wallplate", 930, 328, 90, [0, 109, "sss"]], ["wallplate", 414, 55, -90, [0, 109, "s"]], ["wallplate", 828, 474, 0, [0, 109, "s"]],
+   ["wallplate", 500, 701.5, 180, [0, 109, "o"], {"y": 0.9}], ["wallplate", 625, 701.5, 180, [0, 109, "o"], {"y": 0.9}], ["wallplate", 691, 630, 90, [0, 109, "o"], {"y": 0.9}], ["wallplate", 691, 490, 90, [0, 109, "o"], {"y": 0.9}],
+   ["grille", 200, 339.5, 0, [-23, 23, 284, 302]], ["grille", 399, 119, 90, [-23, 23, 251, 270]], ["spots", [[230, 540, 305], [800, 380, 305], [200, 80, 274], [720, 200, 257], [500, 130, 257], [780, 640, 257]], [[330, 430, 305], [320, 250, 274]]], ["fan", 861.38, 42.0, 257]]
+ },
+ "placed": {
+  "about": ["What place.py adds in Unreal besides the models of parts. models = shared models: name: [asset, x, y, yaw]. slide = barn door: x, y, yaw. cans = ceiling lamps: x, y, ceiling. undercab = strips under the wall cabinets: x, y, direction, length. mirror = the light behind the mirrors: x, y, direction, width.",
+   "The places of the ceiling lamps are guesses in the pattern of L10; there are no photos of this home."],
+  "models": {"Range": ["B/SM_B_Range3", 805.5, 105.1, 180], "Hood": ["B/SM_B_Hood3", 805.5, 105.1, 180], "Faucet": ["B/SM_B_Faucet2", 94.6, 459, 90], "BathToilet": ["B/SM_B_Bath1_Toilet3", -79.8, 966.7, 0]},
+  "slide": {"closet": [395.75, 70.6, 90]},
+  "cans": [[389.25, 389.5, 305], [513.25, 389.5, 305], [389.25, 570.0, 305], [513.25, 570.0, 305], [176.7, 518.69, 305], [870, 376, 305], [735, 376, 305], [470, 90, 257], [720, 110, 257], [861.38, 42.0, 255.45], [856, 226, 257], [780, 560, 257]],
+  "undercab": [[661, 582, 90, 234], [500, 671.5, 0, 43], [615, 671.5, 0, 32]],
+  "mirror": [[747.8, 4, 90, 171]],
+  "shade": [["View_Shade_L04", -44, 350.75]]
+ },
+ "walk": [[[845, 398], [767, 385], [767, 540], [767, 640]], [[845, 398], [710, 355], [710, 240], [710, 122], [600, 122], [500, 119], [350, 119], [343, 250], [343, 400], [200, 520], [330, 560], [330, 600], [250, 380], [560, 360], [575, 560]]],
+ "views": {
+  "about": "Test pictures of visit.py: camera x, y, height, target x, y, height, angle of view.",
+  "living": [660, 385, 160, 60, 600, 110, 85], "window": [330, 520, 160, 0, 470, 140, 85], "back": [60, 660, 160, 600, 400, 110, 85], "kitchen": [330, 380, 160, 640, 640, 110, 80], "niche": [540, 590, 150, 490, 280, 110, 70], "hall": [640, 380, 160, 930, 390, 120, 85],
+  "bedroom": [380, 300, 160, 60, 60, 110, 90], "bed2": [50, 60, 160, 399, 200, 110, 90], "closet": [470, 215, 160, 560, 0, 110, 95], "bath": [690, 270, 160, 800, 0, 110, 85], "shower": [690, 60, 160, 860, 230, 100, 85], "laundry": [730, 690, 160, 880, 520, 60, 85]
+ },
+ "windows": {
+  "about": "Along the glass, from north to south. A = as drawn (floors 47 and 49). For B and C only the panels are known, from homes.json; their opening windows come from step 1 of the windows plan.",
+  "strip": 183,
+  "panel_middles": {"A": [-9, 174, 540, 723], "B": [174, 357, 723], "C": [-9, 357, 540]},
+  "floors": {"A": [47, 49], "B": [48, 51], "C": [50, 52]},
+  "A": {
+   "panel": [[0, 23.5], [139, 209], [505, 575.5], [690.5, 701.5]],
+   "opening": [[23.5, 78.5], [575.5, 627]],
+   "post": [[78.5, 86.5], [322.5, 330.5], [353, 361.5], [383.5, 391.5], [627, 635.5]]
+  }
+ }
+}

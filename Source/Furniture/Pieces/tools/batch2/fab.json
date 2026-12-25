@@ -1,0 +1,4 @@
+{"M_B_WoolGrey":{"color":[0.5,0.5,0.49],"rough":0.95,"tex":"T_WoolGrey","size":[24,24],"gain":1.62,"bump":"T_WoolGrey_N"},
+"M_B_OakWarm":{"color":[1,1,1],"rough":0.5,"tex":"T_OakWarm","size":[60,15],"gain":1.0,"bump":"T_OakWarm_N"},
+"M_B_DuvetWeave":{"color":[0.33,0.285,0.25],"rough":0.95,"tex":"T_DuvetWeave","size":[16,16],"gain":1.95,"bump":"T_DuvetWeave_N"},
+"M_B_SheetCotton":{"color":[0.76,0.75,0.725],"rough":0.9,"tex":"T_SheetCotton","size":[90,90],"gain":1.48,"bump":"T_SheetCotton_N"}}

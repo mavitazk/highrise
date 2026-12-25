@@ -1,0 +1,9 @@
+"""-Unit=L10 (any) -From=now -As=109 : saves the open version, unchanged, as the NEW draft /Game/Drafts/v109."""
+import sys,traceback
+sys.path.insert(0,'C:/Users/you/Documents/ChatGPT/Highrise/Source/Units/shared')
+try:
+ import unreal as u,unit as q
+ t=q.draft(q.arg('As'));w=u.get_editor_subsystem(u.UnrealEditorSubsystem).get_editor_world()
+ q.from_ok(w)
+ assert u.EditorLoadingAndSavingUtils.save_map(w,t);print('B saved',t)
+except Exception:print('Error',traceback.format_exc().replace('\n',' | '))

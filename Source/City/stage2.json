@@ -1,0 +1,77 @@
+{
+ "City_Buildings": {
+  "mesh": "/Game/U02Study/Ext/SM_Ext_City",
+  "mats": {
+   "City": "/Game/U02Study/Ext/M_Ext_City"
+  }
+ },
+ "City_Terrain": {
+  "mats": {
+   "City_Ground": "/Game/U02Study/Ext/M_Ext_Ground",
+   "City_Sound": "/Game/U02Study/Ext/M_Ext_Water"
+  }
+ },
+ "City_Sea": {
+  "mats": {
+   "City_Water": "/Game/U02Study/Ext/M_Ext_Water"
+  }
+ },
+ "City_FarLand": {
+  "mats": {
+   "Far_Land": "/Game/U02Study/Ext/M_Ext_Far"
+  }
+ },
+ "City_LowRise_NE": {
+  "mesh": "/Game/U02Study/Ext/SM_Ext_Low_NE",
+  "mats": {
+   "City": "/Game/U02Study/Ext/M_Ext_City"
+  }
+ },
+ "City_LowRise_NW": {
+  "mesh": "/Game/U02Study/Ext/SM_Ext_Low_NW",
+  "mats": {
+   "City": "/Game/U02Study/Ext/M_Ext_City"
+  }
+ },
+ "City_LowRise_SE": {
+  "mesh": "/Game/U02Study/Ext/SM_Ext_Low_SE",
+  "mats": {
+   "City": "/Game/U02Study/Ext/M_Ext_City"
+  }
+ },
+ "City_LowRise_SW": {
+  "mesh": "/Game/U02Study/Ext/SM_Ext_Low_SW",
+  "mats": {
+   "City": "/Game/U02Study/Ext/M_Ext_City"
+  }
+ },
+ "new:City_Extras": {
+  "like": "City_LowRise_NE",
+  "mesh": "/Game/U02Study/Ext/SM_Ext_Extras",
+  "mats": {
+   "City": "/Game/U02Study/Ext/M_Ext_City"
+  },
+  "shadow": true
+ },
+ "new:City_Trees_Near": {
+  "like": "City_LowRise_NE",
+  "mesh": "/Game/U02Study/Ext/SM_Ext_Trees_Near",
+  "mats": {
+   "City": "/Game/U02Study/Ext/M_Ext_City"
+  },
+  "shadow": true
+ },
+ "new:City_Trees_Far": {
+  "like": "City_LowRise_NE",
+  "mesh": "/Game/U02Study/Ext/SM_Ext_Trees_Far",
+  "mats": {
+   "City": "/Game/U02Study/Ext/M_Ext_City"
+  },
+  "shadow": false
+ },
+ "City_SpaceNeedle": {
+  "mats": {
+   "Needle_Matte": "/Game/U02Study/Ext/M_Ext_Needle"
+  }
+ }
+}

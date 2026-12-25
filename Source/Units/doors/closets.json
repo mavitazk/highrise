@@ -1,0 +1,183 @@
+{
+ "folds": {
+  "908_R": {
+   "a": 40.77,
+   "b": 50.03,
+   "top": 233.4,
+   "h": 1,
+   "mid": 0.15,
+   "single": false
+  },
+  "908_L": {
+   "a": 40.77,
+   "b": 50.03,
+   "top": 233.4,
+   "h": -1,
+   "mid": 0.15,
+   "single": false
+  },
+  "888_L": {
+   "a": 39.87,
+   "b": 48.93,
+   "top": 231.4,
+   "h": -1,
+   "mid": 0.15,
+   "single": false
+  },
+  "888_R": {
+   "a": 39.87,
+   "b": 48.93,
+   "top": 231.4,
+   "h": 1,
+   "mid": 0.15,
+   "single": false
+  },
+  "866_L": {
+   "a": 38.88,
+   "b": 47.72,
+   "top": 231.4,
+   "h": -1,
+   "mid": 0.3,
+   "single": true
+  }
+ },
+ "actors": {
+  "U02_Bifold_Bed2_L": {
+   "x": 882.0,
+   "y": -292.3,
+   "z": 3046,
+   "yaw": 0,
+   "size": "908_R",
+   "pivot": [
+    40.87,
+    -3.5
+   ]
+  },
+  "U02_Bifold_Bed2_R": {
+   "x": 1064.3,
+   "y": -292.3,
+   "z": 3046,
+   "yaw": -180,
+   "size": "908_L",
+   "pivot": [
+    40.87,
+    3.5
+   ]
+  },
+  "L06_Closet_BifoldA": {
+   "x": 895.8000000000001,
+   "y": -3488.3,
+   "z": 31,
+   "yaw": -90,
+   "size": "888_L",
+   "pivot": [
+    39.97,
+    3.5
+   ]
+  },
+  "L06_Closet_BifoldB": {
+   "x": 895.8000000000001,
+   "y": -3666.6,
+   "z": 31,
+   "yaw": 90,
+   "size": "888_R",
+   "pivot": [
+    39.97,
+    -3.5
+   ]
+  },
+  "L06_Laundry_BifoldA": {
+   "x": 1096.3,
+   "y": -3135.3,
+   "z": 31,
+   "yaw": -90,
+   "size": "888_L",
+   "pivot": [
+    39.97,
+    3.5
+   ]
+  },
+  "L06_Laundry_BifoldB": {
+   "x": 1096.3,
+   "y": -3313.6,
+   "z": 31,
+   "yaw": 90,
+   "size": "888_R",
+   "pivot": [
+    39.97,
+    -3.5
+   ]
+  },
+  "L12_Laundry_Bifold": {
+   "x": 3231.7999999999997,
+   "y": -515.3,
+   "z": 31,
+   "yaw": -90,
+   "size": "866_L",
+   "pivot": [
+    38.98,
+    3.5
+   ]
+  }
+ },
+ "leaves": {
+  "Closet_910_L": {
+   "w": 91.0,
+   "top": 233.4,
+   "h": -1,
+   "entry": false,
+   "closet": true
+  },
+  "Closet_910_R": {
+   "w": 91.0,
+   "top": 233.4,
+   "h": 1,
+   "entry": false,
+   "closet": true
+  }
+ },
+ "frames": {
+  "Closet_910_L_Pair": {
+   "w": 91.0,
+   "top": 233.4,
+   "h": -1,
+   "entry": false,
+   "depth": 8.0,
+   "pair": true
+  },
+  "Closet_910_R_Pair": {
+   "w": 91.0,
+   "top": 233.4,
+   "h": 1,
+   "entry": false,
+   "depth": 8.0,
+   "pair": true
+  }
+ },
+ "doors": {
+  "U02_Door_Laundry_L": {
+   "x": 1192.1999999999998,
+   "y": -542.1,
+   "z": 3046.0,
+   "yaw": -90,
+   "open": -180,
+   "leaf": "SM_B_Leaf2_Closet_910_L",
+   "frame": "SM_B_DoorStop_Closet_910_L_Pair",
+   "instead": "U02_Bifold_Laundry_L",
+   "w": 91.0,
+   "h": -1
+  },
+  "U02_Door_Laundry_R": {
+   "x": 1192.1999999999998,
+   "y": -724.3,
+   "z": 3046.0,
+   "yaw": 90,
+   "open": 180,
+   "leaf": "SM_B_Leaf2_Closet_910_R",
+   "frame": "SM_B_DoorStop_Closet_910_R_Pair",
+   "instead": "U02_Bifold_Laundry_R",
+   "w": 91.0,
+   "h": 1
+  }
+ }
+}

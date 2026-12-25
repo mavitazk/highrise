@@ -1,0 +1,1542 @@
+{
+ "doors": {
+  "L01_Door_Bath": {
+   "x": 2136.6,
+   "y": -715.3,
+   "z": 31.0,
+   "yaw": 0.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_186_L",
+   "old": [
+    2133.3,
+    -706.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L01_Door_Bed": {
+   "x": 1957.1,
+   "y": -471.0,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_196_L",
+   "old": [
+    1947.3,
+    -474.3
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L01_Door_Coat": {
+   "x": 1731.5,
+   "y": -1162.1,
+   "z": 31.0,
+   "yaw": -90.0,
+   "open": -180.0,
+   "leaf": "SM_B_Leaf2_White_715_L",
+   "frame": "SM_B_DoorStop_White_715_148_L",
+   "old": [
+    1739.8,
+    -1158.8
+   ],
+   "oldw": 77.61,
+   "w": 71.5,
+   "h": -1
+  },
+  "L01_Door_Entry": {
+   "x": 1527.9,
+   "y": -1269.6,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_Entry_868_L",
+   "frame": "SM_B_DoorStop_Entry_868_208_L",
+   "old": [
+    1516.6,
+    -1272.9
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L01_Door_Laundry": {
+   "x": 1838.2,
+   "y": -1160.8,
+   "z": 31.0,
+   "yaw": 0.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_196_L",
+   "old": [
+    1834.9,
+    -1151.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L01_Door_Powder": {
+   "x": 1556.4,
+   "y": -992.1,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_186_L",
+   "old": [
+    1547.1,
+    -995.4
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L04_Door0": {
+   "x": 383.2,
+   "y": -1984.8,
+   "z": 31.0,
+   "yaw": -180.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_166_R",
+   "old": [
+    386.5,
+    -1976.5
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L04_Door1": {
+   "x": 640.4,
+   "y": -2163.9,
+   "z": 31.0,
+   "yaw": -90.0,
+   "open": -180.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_166_L",
+   "old": [
+    648.66,
+    -2160.6
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L04_Door2": {
+   "x": 756.6,
+   "y": -2060.3,
+   "z": 31.0,
+   "yaw": -180.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_166_R",
+   "old": [
+    759.86,
+    -2052.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L04_Door3": {
+   "x": 921.2,
+   "y": -2033.0,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 180.0,
+   "leaf": "SM_B_Leaf2_Entry_868_R",
+   "frame": "SM_B_DoorStop_Entry_868_199_R",
+   "old": [
+    934.3,
+    -2036.3
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L04_Door4": {
+   "x": 505.1,
+   "y": -2162.8,
+   "z": 31.0,
+   "yaw": -180.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_715_R",
+   "frame": "SM_B_DoorStop_White_715_148_R",
+   "old": [
+    508.36,
+    -2154.5
+   ],
+   "oldw": 77.61,
+   "w": 71.5,
+   "h": 1
+  },
+  "L04_Door5": {
+   "x": 541.8,
+   "y": -2005.8,
+   "z": 31.0,
+   "yaw": 0.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_148_R",
+   "old": [
+    538.46,
+    -2014.1
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L06_Door0": {
+   "x": 678.6,
+   "y": -3344.2,
+   "z": 31.0,
+   "yaw": -180.0,
+   "open": -270.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_166_L",
+   "old": [
+    681.9,
+    -3352.5
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L06_Door1": {
+   "x": 883.9,
+   "y": -3360.8,
+   "z": 31.0,
+   "yaw": -180.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_166_R",
+   "old": [
+    887.2,
+    -3352.5
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L06_Door2": {
+   "x": 998.8,
+   "y": -3806.6,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_166_L",
+   "old": [
+    990.5,
+    -3809.9
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L06_Door3": {
+   "x": 1091.2,
+   "y": -3319.7,
+   "z": 31.0,
+   "yaw": -180.0,
+   "open": -270.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_166_L",
+   "old": [
+    1094.5,
+    -3328.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L06_Door4": {
+   "x": 1090.2,
+   "y": -3129.8,
+   "z": 31.0,
+   "yaw": -180.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_Entry_868_R",
+   "frame": "SM_B_DoorStop_Entry_868_328_R",
+   "old": [
+    1093.5,
+    -3112.5
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L09_Door0": {
+   "x": 3395.2,
+   "y": -3805.9,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 180.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_166_R",
+   "old": [
+    3403.5,
+    -3809.2
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L09_Door1": {
+   "x": 3173.3,
+   "y": -3265.7,
+   "z": 31.0,
+   "yaw": -180.0,
+   "open": -270.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_166_L",
+   "old": [
+    3176.6,
+    -3274.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L09_Door2": {
+   "x": 3200.5,
+   "y": -2841.7,
+   "z": 31.0,
+   "yaw": 0.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_166_R",
+   "old": [
+    3197.2,
+    -2850.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L09_Door3": {
+   "x": 3009.7,
+   "y": -2841.7,
+   "z": 31.0,
+   "yaw": 0.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_White_715_R",
+   "frame": "SM_B_DoorStop_White_715_166_R",
+   "old": [
+    3006.4,
+    -2850.0
+   ],
+   "oldw": 77.61,
+   "w": 71.5,
+   "h": 1
+  },
+  "L09_Door4": {
+   "x": 2914.8,
+   "y": -2823.7,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_Entry_868_L",
+   "frame": "SM_B_DoorStop_Entry_868_238_L",
+   "old": [
+    2902.0,
+    -2827.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L09_Door5": {
+   "x": 3622.3,
+   "y": -3003.4,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_166_L",
+   "old": [
+    3614.0,
+    -3006.7
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L10_Door_Bath": {
+   "x": 3087.3,
+   "y": -2398.7,
+   "z": 31.0,
+   "yaw": 0.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_186_L",
+   "old": [
+    3084.0,
+    -2389.4
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L10_Door_Bed": {
+   "x": 3435.3,
+   "y": -2322.6,
+   "z": 31.0,
+   "yaw": 0.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_176_L",
+   "old": [
+    3432.0,
+    -2313.8
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L10_Door_Coat": {
+   "x": 3312.6,
+   "y": -2305.0,
+   "z": 31.0,
+   "yaw": 180.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_158_L",
+   "old": [
+    3315.9,
+    -2313.8
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L10_Door_Entry": {
+   "x": 2910.8,
+   "y": -2372.1,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_Entry_868_L",
+   "frame": "SM_B_DoorStop_Entry_868_199_L",
+   "old": [
+    2900.0,
+    -2375.4
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L10_Door_WD": {
+   "x": 3225.3,
+   "y": -2501.4,
+   "z": 31.0,
+   "yaw": 0.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_715_L",
+   "frame": "SM_B_DoorStop_White_715_188_L",
+   "old": [
+    3222.0,
+    -2491.1
+   ],
+   "oldw": 77.61,
+   "w": 71.5,
+   "h": -1
+  },
+  "L10_Door_WalkIn": {
+   "x": 3215.4,
+   "y": -2512.3,
+   "z": 31.0,
+   "yaw": -90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_296_R",
+   "old": [
+    3200.6,
+    -2509.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L12_Door0": {
+   "x": 2913.8,
+   "y": -976.9,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_Entry_868_L",
+   "frame": "SM_B_DoorStop_Entry_868_138_L",
+   "old": [
+    2906.0,
+    -980.2
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L12_Door1": {
+   "x": 3184.5,
+   "y": -886.8,
+   "z": 31.0,
+   "yaw": 0.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_236_L",
+   "old": [
+    3181.2,
+    -875.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L12_Door2": {
+   "x": 3442.8,
+   "y": -857.1,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_715_L",
+   "frame": "SM_B_DoorStop_White_715_166_L",
+   "old": [
+    3434.5,
+    -860.4
+   ],
+   "oldw": 77.61,
+   "w": 71.5,
+   "h": -1
+  },
+  "L12_Door3": {
+   "x": 3211.3,
+   "y": -507.3,
+   "z": 31.0,
+   "yaw": -180.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_166_R",
+   "old": [
+    3214.6,
+    -499.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L12_Door4": {
+   "x": 3415.2,
+   "y": -332.5,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 180.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_216_R",
+   "old": [
+    3426.0,
+    -335.8
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L13_Door0": {
+   "x": 2484.0,
+   "y": -688.8,
+   "z": 31.0,
+   "yaw": -180.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_166_R",
+   "old": [
+    2487.3,
+    -680.5
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L13_Door1": {
+   "x": 2607.7,
+   "y": -702.0,
+   "z": 31.0,
+   "yaw": -90.0,
+   "open": -180.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_166_L",
+   "old": [
+    2616.0,
+    -698.7
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "L13_Door2": {
+   "x": 2653.3,
+   "y": -797.2,
+   "z": 31.0,
+   "yaw": 0.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_Entry_868_R",
+   "frame": "SM_B_DoorStop_Entry_868_288_R",
+   "old": [
+    2650.0,
+    -812.5
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L13_Door3": {
+   "x": 2813.3,
+   "y": -638.0,
+   "z": 31.0,
+   "yaw": -90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_166_R",
+   "old": [
+    2805.0,
+    -634.7
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "L13_Door4": {
+   "x": 2633.7,
+   "y": -378.8,
+   "z": 31.0,
+   "yaw": 90.0,
+   "open": 180.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_166_R",
+   "old": [
+    2642.0,
+    -382.1
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U02_Door_Bath1": {
+   "x": 716.6,
+   "y": -807.8,
+   "z": 3046.0,
+   "yaw": -90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_181_R",
+   "old": [
+    707.6,
+    -804.54
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U02_Door_Bath2": {
+   "x": 1010.1,
+   "y": -517.1,
+   "z": 3046.0,
+   "yaw": -180.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_182_R",
+   "old": [
+    1013.37,
+    -511.6
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U02_Door_Bed1": {
+   "x": 610.93,
+   "y": -615.03,
+   "z": 3046.0,
+   "yaw": -180.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_217_R",
+   "old": [
+    614.23,
+    -603.5
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U02_Door_Bed2": {
+   "x": 1182.1,
+   "y": -379.2,
+   "z": 3046.0,
+   "yaw": -180.0,
+   "open": -270.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_181_L",
+   "old": [
+    1185.37,
+    -387.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "U02_Door_Entry": {
+   "x": 1043.7,
+   "y": -1025.1,
+   "z": 3046.0,
+   "yaw": 0.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_Entry_861_R",
+   "frame": "SM_B_DoorStop_Entry_861_271_R",
+   "old": [
+    1040.4,
+    -1040.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.1,
+   "h": 1
+  },
+  "U03_Door_Bath": {
+   "x": 568.1,
+   "y": -1786.2,
+   "z": 3046.0,
+   "yaw": -90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_195_R",
+   "old": [
+    558.35,
+    -1782.9
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U03_Door_Bed": {
+   "x": 339.0,
+   "y": -1636.1,
+   "z": 3046.0,
+   "yaw": 180.0,
+   "open": 270.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_195_R",
+   "old": [
+    342.3,
+    -1626.35
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U03_Door_Coat_N": {
+   "x": 723.7,
+   "y": -1417.5,
+   "z": 3046.0,
+   "yaw": 90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_889_L",
+   "frame": "SM_B_DoorStop_White_889_177_L_Pair",
+   "old": [
+    713.95,
+    -1420.3
+   ],
+   "oldw": 91.54,
+   "w": 88.9,
+   "h": -1
+  },
+  "U03_Door_Coat_S": {
+   "x": 723.7,
+   "y": -1239.4,
+   "z": 3046.0,
+   "yaw": -90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_889_R",
+   "frame": "SM_B_DoorStop_White_889_177_R_Pair",
+   "old": [
+    713.95,
+    -1236.6
+   ],
+   "oldw": 91.54,
+   "w": 88.9,
+   "h": 1
+  },
+  "U03_Door_Entry": {
+   "x": 904.1,
+   "y": -1478.4,
+   "z": 3046.0,
+   "yaw": -90.0,
+   "open": -180.0,
+   "leaf": "SM_B_Leaf2_Entry_868_L",
+   "frame": "SM_B_DoorStop_Entry_868_429_L",
+   "old": [
+    935.05,
+    -1475.1
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "U03_Door_Laundry": {
+   "x": 825.3,
+   "y": -1233.5,
+   "z": 3046.0,
+   "yaw": -90.0,
+   "open": -180.0,
+   "leaf": "SM_B_Leaf2_White_715_L",
+   "frame": "SM_B_DoorStop_White_715_131_L",
+   "old": [
+    832.75,
+    -1230.2
+   ],
+   "oldw": 77.61,
+   "w": 71.5,
+   "h": -1
+  },
+  "U03_Door_Mech": {
+   "x": 825.3,
+   "y": -1438.1,
+   "z": 3046.0,
+   "yaw": 90.0,
+   "open": 180.0,
+   "leaf": "SM_B_Leaf2_White_715_R",
+   "frame": "SM_B_DoorStop_White_715_131_R",
+   "old": [
+    832.75,
+    -1441.4
+   ],
+   "oldw": 77.61,
+   "w": 71.5,
+   "h": 1
+  },
+  "U03_Door_Powder": {
+   "x": 730.7,
+   "y": -1196.3,
+   "z": 3046.0,
+   "yaw": 0.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_254_R",
+   "old": [
+    727.4,
+    -1209.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U05_Door_Bath2": {
+   "x": 843.0,
+   "y": -3195.5,
+   "z": 3046.0,
+   "yaw": 0.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_186_R",
+   "old": [
+    839.7,
+    -3204.8
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U05_Door_Bed2": {
+   "x": 831.9,
+   "y": -3377.5,
+   "z": 3046.0,
+   "yaw": 0.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_186_L",
+   "old": [
+    828.6,
+    -3368.2
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "U05_Door_Closet2": {
+   "x": 992.5,
+   "y": -3431.2,
+   "z": 3046.0,
+   "yaw": 0.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_186_R",
+   "old": [
+    989.2,
+    -3440.5
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U05_Door_Entry": {
+   "x": 931.2,
+   "y": -2808.0,
+   "z": 3046.0,
+   "yaw": -90.0,
+   "open": -180.0,
+   "leaf": "SM_B_Leaf2_Entry_868_L",
+   "frame": "SM_B_DoorStop_Entry_868_208_L",
+   "old": [
+    942.5,
+    -2804.7
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "U05_Door_Laundry_L": {
+   "x": 690.7,
+   "y": -2796.3,
+   "z": 3046.0,
+   "yaw": 0.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_815_L",
+   "frame": "SM_B_DoorStop_White_815_148_L_Pair",
+   "old": [
+    687.4,
+    -2788.0
+   ],
+   "oldw": 84.575,
+   "w": 81.5,
+   "h": -1
+  },
+  "U05_Door_Laundry_R": {
+   "x": 853.9,
+   "y": -2796.3,
+   "z": 3046.0,
+   "yaw": -180.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_815_R",
+   "frame": "SM_B_DoorStop_White_815_148_R_Pair",
+   "old": [
+    857.2,
+    -2788.0
+   ],
+   "oldw": 84.575,
+   "w": 81.5,
+   "h": 1
+  },
+  "U05_Door_Linen": {
+   "x": 690.2,
+   "y": -3209.7,
+   "z": 3046.0,
+   "yaw": 90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_720_L",
+   "frame": "SM_B_DoorStop_White_720_226_L_Pair",
+   "old": [
+    678.9,
+    -3213.0
+   ],
+   "oldw": 75.62,
+   "w": 72.0,
+   "h": -1
+  },
+  "U05_Door_Linen_S": {
+   "x": 690.2,
+   "y": -3065.3,
+   "z": 3046.0,
+   "yaw": -90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_720_R",
+   "frame": "SM_B_DoorStop_White_720_226_R_Pair",
+   "old": [
+    678.9,
+    -3062.0
+   ],
+   "oldw": 75.62,
+   "w": 72.0,
+   "h": 1
+  },
+  "U05_Door_MBath": {
+   "x": 341.6,
+   "y": -3047.8,
+   "z": 3046.0,
+   "yaw": 180.0,
+   "open": 270.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_246_R",
+   "old": [
+    344.9,
+    -3035.5
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U05_Door_MBed": {
+   "x": 601.3,
+   "y": -3014.1,
+   "z": 3046.0,
+   "yaw": 90.0,
+   "open": 180.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_186_R",
+   "old": [
+    610.6,
+    -3017.4
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U05_Door_MCloset": {
+   "x": 428.8,
+   "y": -2859.6,
+   "z": 3046.0,
+   "yaw": 0.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_186_R",
+   "old": [
+    425.5,
+    -2868.9
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U06_Door_Bath": {
+   "x": 1702.0,
+   "y": -3130.6,
+   "z": 3046.0,
+   "yaw": 0.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_191_R",
+   "old": [
+    1698.7,
+    -3140.1
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U06_Door_Bed": {
+   "x": 1560.5,
+   "y": -3447.2,
+   "z": 3046.0,
+   "yaw": -90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_186_R",
+   "old": [
+    1551.2,
+    -3443.9
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U06_Door_Entry": {
+   "x": 1174.8,
+   "y": -2798.7,
+   "z": 3046.0,
+   "yaw": -90.0,
+   "open": 0.0,
+   "leaf": "SM_B_Leaf2_Entry_868_R",
+   "frame": "SM_B_DoorStop_Entry_868_158_R",
+   "old": [
+    1166.0,
+    -2795.4
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U06_Door_Linen": {
+   "x": 1359.3,
+   "y": -3010.9,
+   "z": 3046.0,
+   "yaw": 0.0,
+   "open": 90.0,
+   "leaf": "SM_B_Leaf2_White_868_R",
+   "frame": "SM_B_DoorStop_White_868_186_R",
+   "old": [
+    1356.0,
+    -3020.2
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": 1
+  },
+  "U06_Door_Powder": {
+   "x": 1480.4,
+   "y": -2920.3,
+   "z": 3046.0,
+   "yaw": -90.0,
+   "open": -180.0,
+   "leaf": "SM_B_Leaf2_White_868_L",
+   "frame": "SM_B_DoorStop_White_868_246_L",
+   "old": [
+    1492.7,
+    -2917.0
+   ],
+   "oldw": 92.53500000000001,
+   "w": 86.8,
+   "h": -1
+  },
+  "U06_Door_WD": {
+   "x": 1472.7,
+   "y": -2910.4,
+   "z": 3046.0,
+   "yaw": -180.0,
+   "open": -90.0,
+   "leaf": "SM_B_Leaf2_White_715_R",
+   "frame": "SM_B_DoorStop_White_715_138_R",
+   "old": [
+    1476.0,
+    -2902.6
+   ],
+   "oldw": 77.61,
+   "w": 71.5,
+   "h": 1
+  }
+ },
+ "leaves": {
+  "White_868_L": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": -1,
+   "entry": false
+  },
+  "White_715_L": {
+   "w": 71.5,
+   "top": 231.4,
+   "h": -1,
+   "entry": false
+  },
+  "Entry_868_L": {
+   "w": 86.8,
+   "top": 241.5,
+   "h": -1,
+   "entry": true
+  },
+  "White_868_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false
+  },
+  "Entry_868_R": {
+   "w": 86.8,
+   "top": 241.5,
+   "h": 1,
+   "entry": true
+  },
+  "White_715_R": {
+   "w": 71.5,
+   "top": 231.4,
+   "h": 1,
+   "entry": false
+  },
+  "Entry_861_R": {
+   "w": 86.1,
+   "top": 241.5,
+   "h": 1,
+   "entry": true
+  },
+  "White_889_L": {
+   "w": 88.9,
+   "top": 231.4,
+   "h": -1,
+   "entry": false
+  },
+  "White_889_R": {
+   "w": 88.9,
+   "top": 231.4,
+   "h": 1,
+   "entry": false
+  },
+  "White_815_L": {
+   "w": 81.5,
+   "top": 231.4,
+   "h": -1,
+   "entry": false
+  },
+  "White_815_R": {
+   "w": 81.5,
+   "top": 231.4,
+   "h": 1,
+   "entry": false
+  },
+  "White_720_L": {
+   "w": 72.0,
+   "top": 231.4,
+   "h": -1,
+   "entry": false
+  },
+  "White_720_R": {
+   "w": 72.0,
+   "top": 231.4,
+   "h": 1,
+   "entry": false
+  }
+ },
+ "frames": {
+  "White_868_186_L": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 18.6,
+   "pair": false
+  },
+  "White_868_196_L": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 19.6,
+   "pair": false
+  },
+  "White_715_148_L": {
+   "w": 71.5,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 14.8,
+   "pair": false
+  },
+  "Entry_868_208_L": {
+   "w": 86.8,
+   "top": 241.5,
+   "h": -1,
+   "entry": true,
+   "depth": 20.8,
+   "pair": false
+  },
+  "White_868_166_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 16.6,
+   "pair": false
+  },
+  "White_868_166_L": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 16.6,
+   "pair": false
+  },
+  "Entry_868_199_R": {
+   "w": 86.8,
+   "top": 241.5,
+   "h": 1,
+   "entry": true,
+   "depth": 19.9,
+   "pair": false
+  },
+  "White_715_148_R": {
+   "w": 71.5,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 14.8,
+   "pair": false
+  },
+  "White_868_148_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 14.8,
+   "pair": false
+  },
+  "Entry_868_328_R": {
+   "w": 86.8,
+   "top": 241.5,
+   "h": 1,
+   "entry": true,
+   "depth": 32.8,
+   "pair": false
+  },
+  "White_715_166_R": {
+   "w": 71.5,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 16.6,
+   "pair": false
+  },
+  "Entry_868_238_L": {
+   "w": 86.8,
+   "top": 241.5,
+   "h": -1,
+   "entry": true,
+   "depth": 23.8,
+   "pair": false
+  },
+  "White_868_176_L": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 17.6,
+   "pair": false
+  },
+  "White_868_158_L": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 15.8,
+   "pair": false
+  },
+  "Entry_868_199_L": {
+   "w": 86.8,
+   "top": 241.5,
+   "h": -1,
+   "entry": true,
+   "depth": 19.9,
+   "pair": false
+  },
+  "White_715_188_L": {
+   "w": 71.5,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 18.8,
+   "pair": false
+  },
+  "White_868_296_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 29.6,
+   "pair": false
+  },
+  "Entry_868_138_L": {
+   "w": 86.8,
+   "top": 241.5,
+   "h": -1,
+   "entry": true,
+   "depth": 13.8,
+   "pair": false
+  },
+  "White_868_236_L": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 23.6,
+   "pair": false
+  },
+  "White_715_166_L": {
+   "w": 71.5,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 16.6,
+   "pair": false
+  },
+  "White_868_216_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 21.6,
+   "pair": false
+  },
+  "Entry_868_288_R": {
+   "w": 86.8,
+   "top": 241.5,
+   "h": 1,
+   "entry": true,
+   "depth": 28.8,
+   "pair": false
+  },
+  "White_868_181_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 18.1,
+   "pair": false
+  },
+  "White_868_182_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 18.2,
+   "pair": false
+  },
+  "White_868_217_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 21.7,
+   "pair": false
+  },
+  "White_868_181_L": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 18.1,
+   "pair": false
+  },
+  "Entry_861_271_R": {
+   "w": 86.1,
+   "top": 241.5,
+   "h": 1,
+   "entry": true,
+   "depth": 27.1,
+   "pair": false
+  },
+  "White_868_195_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 19.5,
+   "pair": false
+  },
+  "White_889_177_L_Pair": {
+   "w": 88.9,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 17.7,
+   "pair": true
+  },
+  "White_889_177_R_Pair": {
+   "w": 88.9,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 17.7,
+   "pair": true
+  },
+  "Entry_868_429_L": {
+   "w": 86.8,
+   "top": 241.5,
+   "h": -1,
+   "entry": true,
+   "depth": 42.9,
+   "pair": false
+  },
+  "White_715_131_L": {
+   "w": 71.5,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 13.1,
+   "pair": false
+  },
+  "White_715_131_R": {
+   "w": 71.5,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 13.1,
+   "pair": false
+  },
+  "White_868_254_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 25.4,
+   "pair": false
+  },
+  "White_868_186_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 18.6,
+   "pair": false
+  },
+  "White_815_148_L_Pair": {
+   "w": 81.5,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 14.8,
+   "pair": true
+  },
+  "White_815_148_R_Pair": {
+   "w": 81.5,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 14.8,
+   "pair": true
+  },
+  "White_720_226_L_Pair": {
+   "w": 72.0,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 22.6,
+   "pair": true
+  },
+  "White_720_226_R_Pair": {
+   "w": 72.0,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 22.6,
+   "pair": true
+  },
+  "White_868_246_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 24.6,
+   "pair": false
+  },
+  "White_868_191_R": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 19.1,
+   "pair": false
+  },
+  "Entry_868_158_R": {
+   "w": 86.8,
+   "top": 241.5,
+   "h": 1,
+   "entry": true,
+   "depth": 15.8,
+   "pair": false
+  },
+  "White_868_246_L": {
+   "w": 86.8,
+   "top": 231.4,
+   "h": -1,
+   "entry": false,
+   "depth": 24.6,
+   "pair": false
+  },
+  "White_715_138_R": {
+   "w": 71.5,
+   "top": 231.4,
+   "h": 1,
+   "entry": false,
+   "depth": 13.8,
+   "pair": false
+  }
+ }
+}
