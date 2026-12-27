@@ -1,6 +1,6 @@
 # Seattle Highrise
 
-Walk through 182 apartments in a downtown Seattle high-rise. Pick any home on floors 41 to 57 on the floor map, step inside, and see its real view at any hour of any day of the year: low winter sun, dusk with the lamps coming on, rain on the glass, or a sea of low clouds.
+Walk through 184 apartments in a downtown Seattle high-rise. Pick any home on floors 41 to 57 on the floor map, step inside, and see its real view at any hour of any day of the year: low winter sun, dusk with the lamps coming on, rain on the glass, or a sea of low clouds.
 
 Built in Unreal Engine 5, with every model made in Blender by script.
 
@@ -8,9 +8,9 @@ Built in Unreal Engine 5, with every model made in Blender by script.
 
 *A slow walk through a corner home on floor 53 on the shortest day of the year, from low sun to dusk. ([Full-quality video](media/hero.mp4))*
 
-| 182 homes | 44 layouts | 17 floors | 71 furnished |
+| 184 homes | 46 layouts | 17 floors | 71 furnished |
 |:---:|:---:|:---:|:---:|
-| every home on floors 41 to 57 but two | each with its own kitchen, baths and closets | each with its own windows, finish and view | the other 111 are empty, to judge the space |
+| every home on floors 41 to 57 | each with its own kitchen, baths and closets | each with its own windows, finish and view | the other 113 are empty, to judge the space |
 
 ## The homes
 
@@ -69,14 +69,14 @@ The city, the bay and the mountains are modelled too: 1201 Third Avenue with its
 - **Lights.** On at dusk by themselves, always on, or off.
 - **Furniture.** In colour, in plain white, or hidden.
 - **Open the doors.** Bedrooms, baths, closets, barn doors and sliding doors.
-- **Take a picture.** One press saves a picture 3840 pixels wide with exactly calculated light, like the one below.
+- **Take a picture** (in the Unreal project, not in the download). One press saves a picture 3840 pixels wide with exactly calculated light, like the one below.
 
 <img src="media/picture_button.jpg" width="100%" alt="A furnished living room in low December sun, made with the picture button">
 
 ## How it was made
 
 1. **One plan file per layout.** A short recipe says where the walls, doors, kitchen, baths and closets are. From that, scripts place the switches, outlets, baseboards, ceiling lamps and room light, and check that every door opens freely.
-2. **A kit of parts.** Cabinets, sinks, doors, windows and appliances are built once in Blender, by script, and used in every home in the right size. All 33 empty layouts can be rebuilt from scratch in under a minute.
+2. **A kit of parts.** Cabinets, sinks, doors, windows and appliances are built once in Blender, by script, and used in every home in the right size. All 35 empty layouts can be rebuilt from scratch in under a minute.
 3. **Every floor is different.** The window pattern of the tower changes from floor to floor, so each home has the windows of its own floor. Even floors have the dark finish, odd floors the light one.
 4. **Tested by a visitor.** A script visits every home through the map, rides through all its floors, opens and shuts each door, and walks through every doorway.
 5. **The light.** Unreal's Lumen, with a brightness for each room, so a windowless hall and a sunny corner both look right.
@@ -90,7 +90,22 @@ Read more: [Floors 41 to 57](docs/all-homes.md) · [The first eleven layouts](do
 
 ## Try it
 
-A Windows version to download is on the way. Until then, the films and pictures here show the current state.
+1. Download `Highrise-2.0-Windows.zip` from the [Releases page](https://github.com/mavitazk/highrise/releases/latest). It is about 1.4 GB.
+2. Unpack it anywhere and start `Highrise.exe`. Nothing is installed.
+3. Windows may warn you, because the program is not signed: choose **More info**, then **Run anyway**.
+
+You need 64-bit Windows 10 or 11 and a strong graphics card with DirectX 12. It was only tried on an RTX 4090; on something smaller, choose **Low** in the panel.
+
+| Key | What it does |
+|---|---|
+| W A S D, mouse, Ctrl | Walk, look around, crouch |
+| E | Open or shut the door you look at |
+| L, O | Lights, next weather |
+| Tab | Show or hide the panel |
+| F11 | Full screen or window |
+| Esc | Quit |
+
+It opens where you left it.
 
 ## What's in this repo
 
