@@ -69,7 +69,6 @@ The city, the bay and the mountains are modelled too: 1201 Third Avenue with its
 - **Lights.** On at dusk by themselves, always on, or off.
 - **Furniture.** In colour, in plain white, or hidden.
 - **Open the doors.** Bedrooms, baths, closets, barn doors and sliding doors.
-- **Take a picture** (in the Unreal project, not in the download). One press saves a picture 3840 pixels wide with exactly calculated light, like the one below.
 
 <img src="media/picture_button.jpg" width="100%" alt="A furnished living room in low December sun, made with the picture button">
 
